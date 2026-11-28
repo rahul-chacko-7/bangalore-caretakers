@@ -86,7 +86,7 @@ export default function CaregiverTrainingPage() {
             <div className="space-y-3">
               <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">How to join</h2>
               <ol className="space-y-2 text-sm text-slate-700 list-decimal pl-5">
-                <li>Call or WhatsApp +91 77605 06666.</li>
+                <li>Call +91 77605 06666.</li>
                 <li>Confirm the next batch dates, duration and fees.</li>
                 <li>Visit the training centre at #206, BCT Nagar, Athmavidyanagar Layout, Kothanur, Bangalore 560077.</li>
               </ol>

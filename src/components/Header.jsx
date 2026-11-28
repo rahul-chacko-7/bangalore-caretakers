@@ -76,15 +76,6 @@ export default function Header({ onOpenInquiry }) {
               <span className="text-slate-200">Discuss availability and facilities</span>
             </a>
 
-            <a
-              href={`https://wa.me/${GENERAL_INFO.whatsappNumber}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hidden sm:inline-flex items-center gap-1 text-emerald-400 hover:text-emerald-300 font-bold transition-colors"
-            >
-              <MessageSquare className="w-3.5 h-3.5" /> WhatsApp Us
-            </a>
-
             <a 
               href={`tel:${GENERAL_INFO.phoneRaw}`} 
               className="font-black text-amber-400 hover:text-amber-300 inline-flex items-center gap-1 text-xs"
@@ -457,18 +448,8 @@ export default function Header({ onOpenInquiry }) {
             {/* 4. Trust Badges & Contact Options */}
             <div className="pt-4 space-y-2.5">
               
-              {/* WhatsApp & Google Reviews Quick Action Row */}
-              <div className="grid grid-cols-2 gap-2">
-                <a
-                  href={`https://wa.me/${GENERAL_INFO.whatsappNumber}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-1.5 bg-emerald-50 border border-emerald-200 text-emerald-800 py-2.5 px-3 rounded-xl font-bold text-xs hover:bg-emerald-100 transition-colors"
-                >
-                  <MessageSquare className="w-4 h-4 text-emerald-600" />
-                  <span>WhatsApp Us</span>
-                </a>
-
+              {/* Quick action row */}
+              <div className="grid grid-cols-1 gap-2">
                 <a
                   href="https://share.google/W9H1wtPkYyfOfYpsT"
                   target="_blank"

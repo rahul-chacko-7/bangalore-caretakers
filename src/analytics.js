@@ -27,8 +27,6 @@ export function trackPageView(pathname) {
 function onClick(event) {
   const link = event.target.closest?.('a[href^="tel:"]');
   if (!link) return;
-  // WhatsApp taps are already captured by GA4 (outbound click -> whatsapp_click
-  // custom event), so only phone taps are sent from here.
   track('phone_call_click', { link_text: link.textContent.trim().slice(0, 60), page_path: window.location.pathname });
 }
 

@@ -34,7 +34,7 @@ export default function AboutPage({ onOpenInquiry }) {
           </ul>
           <h2 className="text-2xl font-black text-slate-900 pt-4">How care starts</h2>
           <ol className="list-decimal pl-5 space-y-2 text-slate-700">
-            <li><strong>Talk to us.</strong> Call or WhatsApp 77605 06666 with the person's age, health conditions and the help needed.</li>
+            <li><strong>Talk to us.</strong> Call 77605 06666 with the person's age, health conditions and the help needed.</li>
             <li><strong>Assessment.</strong> We review reports, mobility, diet and medicines, at home or during a visit to Kothanur.</li>
             <li><strong>Written plan.</strong> You receive the duties, shift timing and monthly fee in writing before care begins.</li>
             <li><strong>Care and review.</strong> We stay in touch with the family and adjust the plan as health changes.</li>

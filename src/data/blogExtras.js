@@ -1,7 +1,7 @@
 // Extra sections appended to each blog post (added 28 Nov 2026) so every guide
 // answers the follow-up questions families ask after the first read.
 const link = (href, text) => `<a href="${href}" class="text-teal-600 underline font-semibold">${text}</a>`;
-const CALL = `<p>If you want to talk it through, call or WhatsApp <a href="tel:+917760506666" class="text-teal-600 underline font-semibold">77605 06666</a>. We are in Kothanur, North Bangalore, and also provide care at home across the city.</p>`;
+const CALL = `<p>If you want to talk it through, call <a href="tel:+917760506666" class="text-teal-600 underline font-semibold">77605 06666</a>. We are in Kothanur, North Bangalore, and also provide care at home across the city.</p>`;
 
 export const BLOG_EXTRAS = {
   'how-to-choose-old-age-home-bangalore': `

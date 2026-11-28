@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin, Clock, ShieldCheck, MessageSquare } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, ShieldCheck } from 'lucide-react';
 import SEO from '../components/SEO';
 import FAQSection from '../components/FAQSection';
 import { GENERAL_INFO } from '../data/keywordsData';
@@ -41,18 +41,11 @@ export default function ContactPage({ onOpenInquiry }) {
 
             <div className="p-6 rounded-2xl bg-teal-50 border border-teal-200 space-y-4">
               <div className="p-3 bg-teal-600 text-white rounded-xl w-fit font-bold">
-                <MessageSquare className="w-6 h-6" />
+                <Mail className="w-6 h-6" />
               </div>
-              <h3 className="text-xl font-bold text-slate-900">WhatsApp Instant Connect</h3>
-              <p className="text-sm text-slate-700">Ask about availability, fees and arranging a facility visit.</p>
-              <a 
-                href={`https://wa.me/${GENERAL_INFO.whatsappNumber}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm font-bold text-teal-800 hover:underline block"
-              >
-                Chat on WhatsApp →
-              </a>
+              <h3 className="text-xl font-bold text-slate-900">Email the care team</h3>
+              <p className="text-sm text-slate-700">Send reports or questions about availability, fees and facility visits.</p>
+              <a href={`mailto:${GENERAL_INFO.email}`} className="text-sm font-bold text-teal-800 hover:underline block">{GENERAL_INFO.email} →</a>
             </div>
 
             <div className="p-6 rounded-2xl bg-blue-50 border border-blue-200 space-y-4">

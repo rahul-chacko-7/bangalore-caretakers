@@ -22,7 +22,7 @@ export const TEAM_POINTS = [
 ];
 
 export const START_STEPS = [
-  { title: 'Tell us the care need', text: 'Call or WhatsApp with the diagnosis, mobility, current medicines, any prescribed procedures and the hours of support you need.' },
+  { title: 'Tell us the care need', text: 'Call with the diagnosis, mobility, current medicines, any prescribed procedures and the hours of support you need.' },
   { title: 'Care assessment', text: 'The care team reviews doctor instructions and discharge notes and recommends a caretaker, nurse or residential stay.' },
   { title: 'Written care plan', text: 'You receive the scope of care, the type of professional, shift timings and the fee before anything is confirmed.' },
   { title: 'Start and review', text: 'Care begins at home or at the Kothanur facility, with family updates and a reassessment if needs change.' }

@@ -44,11 +44,11 @@ export default function OldAgeHomesPage({ onOpenInquiry }) {
     },
     {
       q: "How does admission work?",
-      a: "Call or WhatsApp with the senior’s health condition, the care team assesses nursing and personal-care needs, you visit and review the care plan, then the admission date is confirmed once the room, documents and plan are agreed."
+      a: "Call with the senior’s health condition, the care team assesses nursing and personal-care needs, you visit and review the care plan, then the admission date is confirmed once the room, documents and plan are agreed."
     },
     {
       q: "How do families abroad stay informed?",
-      a: "The care team shares regular updates by phone or WhatsApp and contacts the family when health needs change."
+      a: "The care team shares regular updates by phone and contacts the family when health needs change."
     }
   ];
 

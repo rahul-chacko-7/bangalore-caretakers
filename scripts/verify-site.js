@@ -41,24 +41,17 @@ try {
   await page.setBypassServiceWorker(true);
   await page.setRequestInterception(true);
   page.on('request', request => request.url().startsWith(base) || request.url().startsWith('data:') ? request.continue() : request.abort());
-  // Stub the external handoff: no application or enquiry is actually sent.
-  await page.evaluateOnNewDocument(() => { window.open = (...args) => { window.__handoff = args; return null; }; });
+  // Enquiries are phone-only: the dialog shows a call link and no form.
   const goto = async route => { await page.goto(`${base}${route}`, { waitUntil: 'domcontentloaded' }); await page.waitForFunction(expected => document.documentElement.dataset.seoPath === expected, {}, route); };
   await page.setViewport({ width: 390, height: 844 });
   await goto('/');
   await page.evaluate(() => [...document.querySelectorAll('button')].find(button => button.textContent.includes('Inquire Available'))?.click());
   await page.waitForSelector('[role=dialog]');
-  assert.equal(await page.$eval('select', select => select.value), 'Old Age Home / Nursing Care');
-  assert.equal(await page.evaluate(() => document.activeElement.id), 'inquiry-name');
-  await page.type('#inquiry-name', 'Local Test'); await page.type('#inquiry-phone', 'invalid');
-  await page.click('button[type=submit]'); await page.waitForSelector('[role=alert]');
-  assert.equal(await page.evaluate(() => window.__handoff), undefined);
-  await page.$eval('#inquiry-phone', input => { input.select(); }); await page.type('#inquiry-phone', '9876543210');
-  await page.click('button[type=submit]'); await page.waitForSelector('[role=status] a');
-  assert.ok(await page.evaluate(() => window.__handoff[0].includes('wa.me/917760506666')));
-  assert.ok(!(await page.$eval('[role=status]', element => element.textContent)).includes('Received'));
+  assert.equal(await page.$('[role=dialog] form'), null);
+  assert.equal(await page.evaluate(() => document.activeElement.getAttribute('href')), 'tel:+917760506666');
+  assert.ok((await page.$eval('[role=dialog]', element => element.textContent)).includes('Old Age Home / Nursing Care'));
   await page.keyboard.press('Escape'); assert.equal(await page.$('[role=dialog]'), null);
-  // Wizard retains both care condition and location in the modal.
+  // Wizard passes the chosen care type into the call dialog.
   await page.waitForFunction(() => [...document.querySelectorAll('button')].some(button => button.textContent.includes('Dementia & Memory Care')));
   await page.evaluate(() => [...document.querySelectorAll('button')].find(button => button.textContent.includes('Dementia & Memory Care')).click());
   await page.waitForFunction(() => [...document.querySelectorAll('button')].some(button => button.textContent.includes('Care Provided At Home')));
@@ -66,19 +59,17 @@ try {
   await page.waitForFunction(() => [...document.querySelectorAll('button')].some(button => button.textContent.includes('Ask about fees')));
   await page.evaluate(() => [...document.querySelectorAll('button')].find(button => button.textContent.includes('Ask about fees')).click());
   await page.waitForSelector('[role=dialog]');
-  assert.equal(await page.$eval('select', select => select.value), 'Dementia Care - At Home');
+  assert.ok((await page.$eval('[role=dialog]', element => element.textContent)).includes('Dementia Care - At Home'));
   await page.keyboard.press('Escape');
   await goto('/home-nursing-services-bangalore');
   await page.evaluate(() => document.querySelector('main button')?.click());
   await page.waitForSelector('[role=dialog]');
-  assert.equal(await page.$eval('select', select => select.value), 'Home Nursing Services');
+  assert.ok((await page.$eval('[role=dialog]', element => element.textContent)).includes('Home Nursing Services'));
   await page.keyboard.press('Escape');
   await goto('/caretaker-nursing-jobs-bangalore');
-  assert.equal(await page.$eval('#job-role', element => element.value), 'Female Nurse / Caretaker');
-  await page.type('#job-name', 'Local Applicant'); await page.type('#job-phone', '9876543210');
-  await page.click('button[type=submit]'); await page.waitForSelector('[role=status]');
-  assert.ok(await page.evaluate(() => decodeURIComponent(window.__handoff[0]).includes('Job inquiry for Female Nurse / Caretaker')));
-  assert.ok(!(await page.$eval('main', element => element.textContent)).includes('Submitted Successfully'));
+  assert.equal(await page.$('main form'), null);
+  assert.ok(await page.$('main a[href="tel:+917760506666"]'));
+  assert.equal(await page.evaluate(() => document.querySelectorAll('a[href*="wa.me"]').length), 0);
   // Transition from a schema-bearing route to one without page schema.
   await goto(`/blog/${BLOG_POSTS[0].slug}`);
   await page.evaluate(() => [...document.querySelectorAll('a')].find(link => link.textContent === 'Privacy Policy')?.click());
@@ -98,5 +89,5 @@ try {
   }
   assert.deepEqual(errors, []);
   assert.deepEqual(await page.evaluate(() => window.__cspErrors), []);
-  console.log(`PASS: ${routes.length} static pages (${assertions} assertions), inquiry validation/handoff, service persistence, wizard, job handoff, schema cleanup, 404, and 390/1440px image/layout checks.`);
+  console.log(`PASS: ${routes.length} static pages (${assertions} assertions), phone-only enquiry dialog, service persistence, wizard, phone-only jobs page, schema cleanup, 404, and 390/1440px image/layout checks.`);
 } finally { await browser?.close(); await new Promise(resolve => server.close(resolve)); }
