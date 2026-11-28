@@ -50,7 +50,9 @@ function headTags(head) {
     `<meta name="twitter:description" content="${escapeAttr(head.description)}" />`,
     `<meta name="twitter:image" content="${escapeAttr(head.image)}" />`,
     `<script id="business-schema" type="application/ld+json">${JSON.stringify(BUSINESS_SCHEMA).replace(/</g, '\\u003c')}</script>`,
-    head.schemaText ? `<script id="dynamic-page-schema" type="application/ld+json">${head.schemaText}</script>` : ''
+    head.schemaText ? `<script id="dynamic-page-schema" type="application/ld+json">${head.schemaText}</script>` : '',
+    head.faqSchemaText ? `<script id="faq-schema" type="application/ld+json">${head.faqSchemaText}</script>` : '',
+    head.breadcrumbText ? `<script id="breadcrumb-schema" type="application/ld+json">${head.breadcrumbText}</script>` : ''
   ];
   return tags.filter(Boolean).join('\n    ');
 }

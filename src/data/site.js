@@ -14,6 +14,7 @@ export const BUSINESS_SCHEMA = {
   currenciesAccepted: 'INR',
   serviceType: ['Residential senior care', 'Home nursing', 'Dementia care', 'Palliative care', 'Assisted living', 'Rehabilitation'],
   knowsAbout: ['elderly care', 'home nursing', 'dementia care', "Alzheimer's care", 'palliative care', 'post-surgery rehabilitation'],
+  sameAs: ['https://www.facebook.com/BangaloreCareTakers/', 'https://x.com/bangalorecare', 'https://www.linkedin.com/company/bangalore-care-takers/', 'https://www.instagram.com/bangalore_care_takers/'],
   image: SOCIAL_IMAGE, logo: `${SITE_URL}/assets/site-logo.png`,
   address: { '@type': 'PostalAddress', streetAddress: '206, BCT Nagar, Athmavidyanagar Layout, Kothanur Post, Doddagubbi Road', addressLocality: 'Bengaluru', addressRegion: 'Karnataka', postalCode: '560077', addressCountry: 'IN' },
   areaServed: [{ '@type': 'City', name: 'Bengaluru' }, { '@type': 'AdministrativeArea', name: 'Karnataka' }],

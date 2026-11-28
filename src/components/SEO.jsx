@@ -10,10 +10,19 @@ export default function SEO({ title = SITE_TITLE, description = SITE_DESCRIPTION
   const keywordText = keywords?.join(', ') || '';
   const schemaText = schemaData ? JSON.stringify(schemaData).replace(/</g, '\\u003c') : '';
   const canonical = new URL(canonicalPath ?? pathname, SITE_URL).href;
+  const crumbName = title.split('|')[0].trim();
+  const breadcrumbText = pathname !== '/' && !noindex ? JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      ...(pathname.startsWith('/blog/') ? [{ '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_URL}/blog` }] : []),
+      { '@type': 'ListItem', position: pathname.startsWith('/blog/') ? 3 : 2, name: crumbName, item: canonical },
+    ],
+  }).replace(/</g, '\\u003c') : '';
   const robots = noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large';
 
   // Server render (build-time prerender): record head tags synchronously.
-  if (head) Object.assign(head, { title, description, keywords: keywordText, canonical, robots, image, schemaText, path: pathname });
+  if (head) Object.assign(head, { title, description, keywords: keywordText, canonical, robots, image, schemaText, breadcrumbText, path: pathname });
 
   useEffect(() => {
     document.title = title;
@@ -38,9 +47,13 @@ export default function SEO({ title = SITE_TITLE, description = SITE_DESCRIPTION
     if (schemaText) {
       const script = document.createElement('script'); script.id = 'dynamic-page-schema'; script.type = 'application/ld+json'; script.textContent = schemaText; document.head.appendChild(script);
     }
+    document.getElementById('breadcrumb-schema')?.remove();
+    if (breadcrumbText) {
+      const crumbs = document.createElement('script'); crumbs.id = 'breadcrumb-schema'; crumbs.type = 'application/ld+json'; crumbs.textContent = breadcrumbText; document.head.appendChild(crumbs);
+    }
     document.documentElement.dataset.seoPath = pathname;
-    return () => { document.getElementById('dynamic-page-schema')?.remove(); delete document.documentElement.dataset.seoPath; };
-  }, [title, description, keywordText, canonical, pathname, schemaText, image, robots]);
+    return () => { document.getElementById('dynamic-page-schema')?.remove(); document.getElementById('breadcrumb-schema')?.remove(); delete document.documentElement.dataset.seoPath; };
+  }, [title, description, keywordText, canonical, pathname, schemaText, breadcrumbText, image, robots]);
   // Runs after the head effect above, so the page view gets this page's title.
   useEffect(() => { trackPageView(pathname); }, [pathname]);
   useEffect(() => { window.scrollTo(0, 0); }, [pathname]);

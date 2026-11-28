@@ -1,6 +1,26 @@
+import { useContext, useEffect } from 'react';
 import { HelpCircle } from 'lucide-react';
+import { HeadContext } from './HeadContext';
+
+const faqSchema = (faqs) => ({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: String(f.q), acceptedAnswer: { '@type': 'Answer', text: String(f.a) } })),
+});
 
 export default function FAQSection({ faqs, title = "Frequently Asked Questions" }) {
+  const head = useContext(HeadContext);
+  const text = faqs?.length && faqs.every((f) => typeof f.q === 'string' && typeof f.a === 'string')
+    ? JSON.stringify(faqSchema(faqs)).replace(/</g, '\\u003c') : '';
+  // Build-time prerender: hand the FAQ schema to the head writer.
+  if (head && text) head.faqSchemaText = text;
+  useEffect(() => {
+    if (!text) return undefined;
+    document.getElementById('faq-schema')?.remove();
+    const el = document.createElement('script'); el.id = 'faq-schema'; el.type = 'application/ld+json'; el.textContent = text;
+    document.head.appendChild(el);
+    return () => el.remove();
+  }, [text]);
   if (!faqs || faqs.length === 0) return null;
 
 
@@ -27,7 +47,7 @@ export default function FAQSection({ faqs, title = "Frequently Asked Questions" 
               className="group bg-white rounded-xl border border-slate-200 p-5 shadow-sm transition-all hover:border-teal-300 [&[open]]:border-teal-500 [&[open]]:ring-1 [&[open]]:ring-teal-500"
             >
               <summary className="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-base sm:text-lg list-none select-none">
-                <span>{faq.q}</span>
+                <h3 className="text-base sm:text-lg font-bold">{faq.q}</h3>
                 <span className="text-teal-600 text-xl font-bold ml-4 group-open:rotate-180 transition-transform">
                   ↓
                 </span>
