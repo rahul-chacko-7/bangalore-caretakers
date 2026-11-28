@@ -1,3 +1,4 @@
+import { BLOG_EXTRAS } from './blogExtras.js';
 export const BLOG_POSTS = [
   {
     id: 'how-to-choose-old-age-home-bangalore',
@@ -573,6 +574,8 @@ export const BLOG_POSTS = [
     faq: [{ question: 'Does home nursing replace rehabilitation therapy?', answer: 'No. Nursing and rehabilitation have different roles. Ask the treating clinician which professionals are required and how their plans should coordinate.' }]
   }
 ];
+// Longer follow-up sections live in blogExtras.js.
+BLOG_POSTS.forEach((post) => { if (BLOG_EXTRAS[post.slug]) post.content += BLOG_EXTRAS[post.slug]; });
 
 // Describes what each shared blog image shows (several posts reuse one image,
 // so the post title is not a valid description of the picture).

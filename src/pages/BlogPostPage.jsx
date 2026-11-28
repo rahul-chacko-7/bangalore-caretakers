@@ -38,6 +38,7 @@ export default function BlogPostPage({ onOpenInquiry }) {
       "url": "https://bangalorecaretakers.in"
     },
     "datePublished": isoDate(post.date),
+    "dateModified": "2026-11-28",
     "mainEntityOfPage": `https://bangalorecaretakers.in/blog/${post.slug}`
   };
 
@@ -49,7 +50,7 @@ export default function BlogPostPage({ onOpenInquiry }) {
         description={post.metaDescription}
         keywords={post.keywords}
         canonicalPath={`/blog/${post.slug}`}
-        schemaData={articleSchema} image={`https://bangalorecaretakers.in${post.image}`}
+        schemaData={post.faq?.length ? [articleSchema, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: post.faq.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }] : articleSchema} image={`https://bangalorecaretakers.in${post.image}`}
       />
 
       {/* Article Header */}

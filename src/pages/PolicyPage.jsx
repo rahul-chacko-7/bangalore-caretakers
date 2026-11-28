@@ -3,7 +3,7 @@ import { GENERAL_INFO } from '../data/keywordsData';
 export default function PolicyPage({ terms = false }) {
   const title = terms ? 'Terms of Service' : 'Privacy Policy';
   return <article className="max-w-3xl mx-auto px-6 py-16 space-y-6 text-slate-700">
-    <SEO title={`${title} | Bangalore Care Takers`} description={terms ? 'How to use the Bangalore Care Takers website and request care services.' : 'How website inquiry and application details are handed off to WhatsApp, and how to contact Bangalore Care Takers about privacy.'} />
+    <SEO title={`${title} | Bangalore Care Takers`} description={terms ? 'Terms for using the Bangalore Care Takers website: how care inquiries work, what information we share, and how to contact us about care services.' : 'How website inquiry and application details are handed off to WhatsApp, and how to contact Bangalore Care Takers about privacy.'} />
     <h1 className="text-4xl font-bold text-slate-900">{title}</h1>
     {terms ? <>
       <h2 className="text-xl font-bold">Website information</h2><p>This website describes care services and lets you contact our team. Content is general information and does not replace an individual medical assessment or advice from your treating clinician.</p>

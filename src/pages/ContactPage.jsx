@@ -1,5 +1,6 @@
 import { Phone, Mail, MapPin, Clock, ShieldCheck, MessageSquare } from 'lucide-react';
 import SEO from '../components/SEO';
+import FAQSection from '../components/FAQSection';
 import { GENERAL_INFO } from '../data/keywordsData';
 
 export default function ContactPage({ onOpenInquiry }) {
@@ -74,8 +75,33 @@ export default function ContactPage({ onOpenInquiry }) {
             </button>
           </div>
 
+          <div className="mt-14 grid md:grid-cols-2 gap-8 text-left">
+            <div className="space-y-3">
+              <h2 className="text-2xl font-bold text-slate-900">Visiting our Kothanur home</h2>
+              <p className="text-slate-700 leading-relaxed">Families are welcome to see the rooms, meet the staff and look at the meals before deciding. Please call first so a senior team member is free to show you around and answer questions about your parent's needs.</p>
+              <p className="text-slate-700 leading-relaxed">We are in Kothanur, North Bangalore, on Doddagubbi Road. Nearby areas include Hennur, Kalyan Nagar, Thanisandra, Hebbal and Yelahanka.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Bangalore+Care+Takers+Kothanur+560077" target="_blank" rel="noopener noreferrer" className="inline-block text-teal-700 font-semibold underline">Open directions in Google Maps</a>
+            </div>
+            <div className="space-y-3">
+              <h2 className="text-2xl font-bold text-slate-900">What to share when you call</h2>
+              <ul className="list-disc pl-5 space-y-2 text-slate-700">
+                <li>Age and main health conditions of the person needing care</li>
+                <li>Help needed each day: bathing, walking, feeding, medicines, nursing tasks</li>
+                <li>Whether you want care at home or a stay in our care home</li>
+                <li>Your area in Bangalore and when care should start</li>
+                <li>Recent discharge summary or prescriptions, if you have them</li>
+              </ul>
+              <p className="text-slate-700">Phone lines are open 24/7 for urgent care needs.</p>
+            </div>
+          </div>
         </div>
       </section>
+      <FAQSection faqs={[
+        { q: 'Can I visit before admitting my parent?', a: 'Yes. Call 77605 06666 to arrange a visit to our Kothanur home and meet the staff first.' },
+        { q: 'Do you provide care at home as well?', a: 'Yes. We send trained caretakers and nurses to homes across Bangalore in 8, 12 and 24-hour shifts.' },
+        { q: 'How fast can care start?', a: 'It depends on the care needed and staff availability. Call us with the details and we will tell you the earliest start date.' },
+        { q: 'Where exactly are you located?', a: '206, BCT Nagar, Athmavidyanagar Layout, Kothanur Post, Doddagubbi Road, Bengaluru 560077.' },
+      ]} />
     </>
   );
 }

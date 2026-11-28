@@ -33,3 +33,16 @@ a:focus-visible, button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* Blog article body (HTML from blogData). No typography plugin is installed,
+   so give headings, lists and tables readable defaults here. */
+.prose h2 { font-size: 1.5rem; line-height: 2rem; font-weight: 700; color: #0f172a; margin: 2rem 0 1rem; }
+.prose h3 { font-size: 1.25rem; line-height: 1.75rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 .75rem; }
+.prose p { color: #334155; line-height: 1.75; margin: 0 0 1rem; }
+.prose ul, .prose ol { padding-left: 1.5rem; margin: 0 0 1rem; color: #334155; }
+.prose ul { list-style: disc; }
+.prose ol { list-style: decimal; }
+.prose li { margin: .35rem 0; line-height: 1.65; }
+.prose table { display: block; width: 100%; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 0 0 1.25rem; font-size: .95rem; }
+.prose th, .prose td { border: 1px solid #e2e8f0; padding: .6rem .75rem; text-align: left; vertical-align: top; }
+.prose thead th { background: #f0fdfa; color: #0f172a; font-weight: 700; }
