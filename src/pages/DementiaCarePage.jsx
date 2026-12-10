@@ -2,6 +2,8 @@ import { Phone, Brain, ShieldCheck, Heart, UserCheck, CheckCircle } from 'lucide
 import SEO from '../components/SEO';
 import TrustBadges from '../components/TrustBadges';
 import FAQSection from '../components/FAQSection';
+import Sources from '../components/Sources';
+import { HEALTH_SOURCES } from '../data/healthSources';
 import { GENERAL_INFO } from '../data/keywordsData';
 import ServiceDetails from '../components/ServiceDetails';
 
@@ -150,6 +152,7 @@ export default function DementiaCarePage({ onOpenInquiry }) {
 
       <ServiceDetails service="dementia" />
       <FAQSection faqs={dementiaFaqs} title="Dementia & Alzheimer's Care - FAQ" />
+      <Sources items={HEALTH_SOURCES.dementia} />
     </>
   );
 }

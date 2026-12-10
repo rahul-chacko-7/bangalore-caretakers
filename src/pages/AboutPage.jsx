@@ -19,6 +19,18 @@ export default function AboutPage({ onOpenInquiry }) {
         <section className="grid grid-cols-1 md:grid-cols-3 gap-6" aria-label="What families can verify">
           {[[MapPin, 'Location and visits', 'The residential address is 206, BCT Nagar, Athmavidyanagar Layout, Kothanur Post, Bengaluru 560077. Arrange a visit and confirm the current room, staffing and facility details before admission.'], [ClipboardCheck, 'Written care scope', 'Ask for the current inclusions, exclusions, shift pattern, equipment, meals, visiting rules, emergency escalation and charges in writing.'], [Users, 'Care-team questions', 'Ask which role is assigned, what training and supervision apply, who coordinates with the family and how replacement or escalation is handled.']].map(([Icon, title, text]) => <article key={title} className="rounded-2xl border border-slate-200 bg-slate-50 p-6"><Icon className="w-7 h-7 text-teal-700" aria-hidden="true" /><h2 className="mt-4 text-xl font-extrabold text-slate-900">{title}</h2><p className="mt-2 text-sm leading-relaxed text-slate-600">{text}</p></article>)}
         </section>
+        <section className="max-w-3xl space-y-3" aria-labelledby="facts-heading">
+          <h2 id="facts-heading" className="text-2xl font-black text-slate-900">Bangalore Care Takers at a glance</h2>
+          <dl className="grid sm:grid-cols-[12rem_1fr] gap-x-6 gap-y-2 text-slate-700">
+            <dt className="font-bold text-slate-900">What we do</dt><dd>Residential elderly care home and home nursing / caretaker services</dd>
+            <dt className="font-bold text-slate-900">Care home location</dt><dd>206, BCT Nagar, Athmavidyanagar Layout, Kothanur Post, Doddagubbi Road, Bengaluru 560077</dd>
+            <dt className="font-bold text-slate-900">Home care area</dt><dd>Across Bangalore</dd>
+            <dt className="font-bold text-slate-900">Availability</dt><dd>Phone lines open 24/7; staff on duty round the clock at the care home</dd>
+            <dt className="font-bold text-slate-900">Google rating</dt><dd>4.9 out of 5 from 757 Google reviews (checked December 2026) — <a className="font-bold text-teal-700 underline" href="https://maps.google.com/?cid=2967591186352388120" target="_blank" rel="noopener noreferrer">read them on Google</a></dd>
+            <dt className="font-bold text-slate-900">Main services</dt><dd>Old age home, dementia and Alzheimer's care, Parkinson's care, palliative care, stroke and paralysis care, bedridden care, home nursing, caretakers at home, post-surgery care, specialised nursing (tracheostomy, catheter, feeding tube, wound, oxygen)</dd>
+            <dt className="font-bold text-slate-900">Contact</dt><dd>+91 77605 06666 · info@bangalorecaretakers.in</dd>
+          </dl>
+        </section>
         <section className="max-w-3xl space-y-4" aria-labelledby="who-heading">
           <h2 id="who-heading" className="text-2xl font-black text-slate-900">Who we are</h2>
           <p className="text-slate-700 leading-relaxed">Bangalore Care Takers looks after older adults and people who need daily or nursing support. We run a residential care home in Kothanur, North Bangalore, and send trained caretakers and nurses to families' homes across the city.</p>

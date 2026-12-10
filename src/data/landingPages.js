@@ -49,7 +49,8 @@ export const LANDING_PAGES = {
       { to: '/elderly-care-in-bangalore', label: 'Elder care services' },
       { to: '/blog/12-hour-vs-24-hour-home-nursing-bangalore', label: '12-hour vs 24-hour care guide' }
     ],
-    service: 'Caretaker at home'
+    service: 'Caretaker at home',
+    sources: 'ageing'
   },
 
   'parkinsons-care-bangalore': {
@@ -78,7 +79,8 @@ export const LANDING_PAGES = {
       { to: '/bedridden-patient-care-bangalore', label: 'Bedridden patient care' },
       { to: '/blog/parkinsons-disease-care-home-bangalore', label: "Parkinson's care guide" }
     ],
-    service: "Parkinson's care"
+    service: "Parkinson's care",
+    sources: 'parkinsons'
   },
 
   'diabetic-care-bangalore': {
@@ -107,7 +109,8 @@ export const LANDING_PAGES = {
       { to: '/oxygen-supportive-care-bangalore', label: 'Oxygen supportive care' },
       { to: '/old-age-homes-bangalore', label: 'Old age home with medical facilities' }
     ],
-    service: 'Diabetic care'
+    service: 'Diabetic care',
+    sources: 'diabetes'
   },
 
   'stroke-paralysis-care-bangalore': {
@@ -137,7 +140,8 @@ export const LANDING_PAGES = {
       { to: '/bedridden-patient-care-bangalore', label: 'Bedridden patient care' },
       { to: '/feeding-tube-care-in-bangalore', label: 'Feeding tube care' }
     ],
-    service: 'Stroke rehabilitation and paralysis care'
+    service: 'Stroke rehabilitation and paralysis care',
+    sources: 'stroke'
   },
 
   'best-old-age-home-services-in-bangalore': {

@@ -4,6 +4,8 @@ import SEO from '../components/SEO';
 import FAQSection from '../components/FAQSection';
 import { CareBasics } from '../components/ServiceDetails';
 import { LANDING_PAGES } from '../data/landingPages';
+import { HEALTH_SOURCES } from '../data/healthSources';
+import Sources from '../components/Sources';
 import { GENERAL_INFO } from '../data/keywordsData';
 import NotFoundPage from './NotFoundPage';
 
@@ -65,6 +67,7 @@ export default function LandingPage({ slug, onOpenInquiry }) {
 
       <CareBasics />
       <FAQSection faqs={page.faqs} />
+      <Sources items={HEALTH_SOURCES[page.sources]} />
 
       <section className="py-12 bg-slate-50 border-t border-slate-200">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">

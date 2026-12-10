@@ -2,6 +2,8 @@ import { Phone, Heart, ShieldCheck, Stethoscope, Activity } from 'lucide-react';
 import SEO from '../components/SEO';
 import TrustBadges from '../components/TrustBadges';
 import FAQSection from '../components/FAQSection';
+import Sources from '../components/Sources';
+import { HEALTH_SOURCES } from '../data/healthSources';
 import { GENERAL_INFO } from '../data/keywordsData';
 import ServiceDetails from '../components/ServiceDetails';
 
@@ -149,6 +151,7 @@ export default function PalliativeCarePage({ onOpenInquiry }) {
 
       <ServiceDetails service="palliative" />
       <FAQSection faqs={palliativeFaqs} title="Palliative & Cancer Care - FAQ" />
+      <Sources items={HEALTH_SOURCES.palliative} />
     </>
   );
 }
