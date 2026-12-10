@@ -3,6 +3,7 @@ import { Phone, ShieldCheck, Heart, Stethoscope, Star, CheckCircle, ArrowRight, 
 import SEO from '../components/SEO';
 import TrustBadges from '../components/TrustBadges';
 import FAQSection from '../components/FAQSection';
+import GoogleReviews from '../components/GoogleReviews';
 import InteractiveCareWizard from '../components/InteractiveCareWizard';
 import CareComparisonMatrix from '../components/CareComparisonMatrix';
 import TransitionCareSection from '../components/TransitionCareSection';
@@ -483,6 +484,7 @@ export default function HomePage({ onOpenInquiry }) {
       </section>
 
       {/* FAQ Section */}
+      <GoogleReviews />
       <FAQSection faqs={homeFaqs} title="Old Age Homes in Bangalore - Frequently Asked Questions" />
     </>
   );
