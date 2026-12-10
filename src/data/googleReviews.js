@@ -1,0 +1,13 @@
+// Google reviews copied from the Bangalore Care Takers Google Maps listing on
+// 10 Dec 2026 (manual update; refresh about once a month). Text shortened in places; spelling fixed.
+export const GOOGLE_RATING = { rating: 4.9, count: 757, checked: 'December 2026' };
+export const GOOGLE_MAPS_URL = 'https://maps.google.com/?cid=2967591186352388120';
+
+export const GOOGLE_REVIEWS = [
+  { author: 'Riyanka Mukherjee', rating: 5, when: 'Late 2025', text: 'Bangalore Care Takers looked after my father, who had advanced dementia and Parkinson’s, with an extraordinary level of compassion and professionalism. In his final months, when he became bedridden and fully dependent, their team provided not just medical support but genuine human care. Every caregiver who attended to him was patient, gentle, and attentive. They kept us informed regularly, handled emergencies calmly, and showed empathy that truly touched our hearts.' },
+  { author: 'Anubhav RC', rating: 5, when: 'July 2026', text: 'I have admitted my mother over here as she is suffering from Dementia. They take very good care of my mother and the nurses are very efficient in handling the patients. I am very satisfied and highly recommend this place for old age care needs.' },
+  { author: 'Margaret Deenamani', rating: 5, when: 'January 2026', text: 'My mother was suffering from stroke and right side completely paralyzed, and dependent for everything. I had admitted my mother 5 years ago and she feels safe and at home with them. They kept me updated and informed about her health and also dealt with emergency so calmly and with patience. I would recommend them completely to everyone.' },
+  { author: 'Satish Srinivas', rating: 5, when: 'July 2026', text: 'Ms. Baby and team taking care of my mom since almost an year now. My mom is suffering from dementia; given this situation, I have noticed they take care of her really well with lot of care and sensitivity. Thank them all here.' },
+  { author: 'Parthasarathi Mukherjee', rating: 5, when: 'Late 2025', text: 'Our experience with Bangalore Care Takers has been very heartening and evoking confidence. The caregivers have not just the skill and experience of handling the inmates, but have compassion and love for the work they carry out. The initiative of the owners in communicating with the family members is also very appreciable.' },
+  { author: 'Natasha Gomez', rating: 5, when: '2024', text: 'Staff of Bangalore Care Takers are more like family. They are extremely sweet and treated our dad with utmost care, respect and love. Dad was in safe hands. I recommend anyone and everyone this place as I can vouch for them.' },
+];

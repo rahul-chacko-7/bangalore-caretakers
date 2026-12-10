@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
 import { Star } from 'lucide-react';
+import { GOOGLE_RATING, GOOGLE_MAPS_URL, GOOGLE_REVIEWS } from '../data/googleReviews';
 
 const Stars = ({ value, size = 'w-4 h-4' }) => (
   <span className="inline-flex" aria-label={`${value} out of 5 stars`}>
@@ -9,19 +9,9 @@ const Stars = ({ value, size = 'w-4 h-4' }) => (
   </span>
 );
 
-// Latest Google reviews, loaded in the browser from /api/reviews.
-// Renders nothing until reviews arrive, so pages work the same without them.
+// Real Google reviews, kept in src/data/googleReviews.js and prerendered into the page.
 export default function GoogleReviews() {
-  const [data, setData] = useState(null);
-  useEffect(() => {
-    let live = true;
-    fetch('/api/reviews')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => { if (live && d?.reviews?.length) setData(d); })
-      .catch(() => {});
-    return () => { live = false; };
-  }, []);
-  if (!data) return null;
+  const data = { ...GOOGLE_RATING, mapsUrl: GOOGLE_MAPS_URL, reviews: GOOGLE_REVIEWS };
   return (
     <section className="py-16 bg-white border-y border-slate-200 px-4" aria-labelledby="google-reviews-heading">
       <div className="max-w-6xl mx-auto">
@@ -55,7 +45,7 @@ export default function GoogleReviews() {
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-xs text-slate-500">Reviews from Google Maps, shown as posted.</p>
+        <p className="mt-4 text-xs text-slate-500">Selected reviews from our Google Maps listing, shortened in places with spelling fixes. Rating checked {data.checked}.</p>
       </div>
     </section>
   );
