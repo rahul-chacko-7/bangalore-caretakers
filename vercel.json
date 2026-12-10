@@ -420,22 +420,22 @@
     },
     {
       "source": "/caretaker-services",
-      "destination": "/home-nursing-services-bangalore",
+      "destination": "/caretaker-at-home-bangalore",
       "permanent": true
     },
     {
       "source": "/caretaker-services-in-bangalore",
-      "destination": "/home-nursing-services-bangalore",
+      "destination": "/caretaker-at-home-bangalore",
       "permanent": true
     },
     {
       "source": "/caretaker-services-in-bangalore/",
-      "destination": "/home-nursing-services-bangalore",
+      "destination": "/caretaker-at-home-bangalore",
       "permanent": true
     },
     {
       "source": "/caretaker-services/",
-      "destination": "/home-nursing-services-bangalore",
+      "destination": "/caretaker-at-home-bangalore",
       "permanent": true
     },
     {
@@ -735,12 +735,12 @@
     },
     {
       "source": "/dementia-or-parkinsons-care-in-bangalore",
-      "destination": "/dementia-alzheimers-care-bangalore",
+      "destination": "/parkinsons-care-bangalore",
       "permanent": true
     },
     {
       "source": "/dementia-or-parkinsons-care-in-bangalore/",
-      "destination": "/dementia-alzheimers-care-bangalore",
+      "destination": "/parkinsons-care-bangalore",
       "permanent": true
     },
     {
@@ -755,22 +755,22 @@
     },
     {
       "source": "/diabetic-care-bangalore",
-      "destination": "/care-guides/diabetic-oxygen-supportive-care-bangalore",
+      "destination": "/diabetic-care-bangalore",
       "permanent": true
     },
     {
       "source": "/diabetic-care-bangalore/",
-      "destination": "/care-guides/diabetic-oxygen-supportive-care-bangalore",
+      "destination": "/diabetic-care-bangalore",
       "permanent": true
     },
     {
       "source": "/diabetic-care-in-bangalore",
-      "destination": "/care-guides/diabetic-oxygen-supportive-care-bangalore",
+      "destination": "/diabetic-care-bangalore",
       "permanent": true
     },
     {
       "source": "/diabetic-care-in-bangalore/",
-      "destination": "/care-guides/diabetic-oxygen-supportive-care-bangalore",
+      "destination": "/diabetic-care-bangalore",
       "permanent": true
     },
     {
@@ -995,12 +995,12 @@
     },
     {
       "source": "/home-for-bedridden-patients-paralysis-treatment-in-bangalore",
-      "destination": "/care-guides/stroke-paralysis-coma-rehabilitation-bangalore",
+      "destination": "/stroke-paralysis-care-bangalore",
       "permanent": true
     },
     {
       "source": "/home-for-bedridden-patients-paralysis-treatment-in-bangalore/",
-      "destination": "/care-guides/stroke-paralysis-coma-rehabilitation-bangalore",
+      "destination": "/stroke-paralysis-care-bangalore",
       "permanent": true
     },
     {
@@ -1315,22 +1315,22 @@
     },
     {
       "source": "/neuro-care-home-in-bangalore",
-      "destination": "/care-guides/stroke-paralysis-coma-rehabilitation-bangalore",
+      "destination": "/stroke-paralysis-care-bangalore",
       "permanent": true
     },
     {
       "source": "/neuro-care-home-in-bangalore/",
-      "destination": "/care-guides/stroke-paralysis-coma-rehabilitation-bangalore",
+      "destination": "/stroke-paralysis-care-bangalore",
       "permanent": true
     },
     {
       "source": "/neuro-rehabilitation-geriatric-care-bangalore",
-      "destination": "/care-guides/stroke-paralysis-coma-rehabilitation-bangalore",
+      "destination": "/stroke-paralysis-care-bangalore",
       "permanent": true
     },
     {
       "source": "/neuro-rehabilitation-geriatric-care-bangalore/",
-      "destination": "/care-guides/stroke-paralysis-coma-rehabilitation-bangalore",
+      "destination": "/stroke-paralysis-care-bangalore",
       "permanent": true
     },
     {
@@ -1845,32 +1845,32 @@
     },
     {
       "source": "/parkinsons-care-in-bangalore",
-      "destination": "/blog/parkinsons-disease-care-home-bangalore",
+      "destination": "/parkinsons-care-bangalore",
       "permanent": true
     },
     {
       "source": "/parkinsons-care-in-bangalore/",
-      "destination": "/blog/parkinsons-disease-care-home-bangalore",
+      "destination": "/parkinsons-care-bangalore",
       "permanent": true
     },
     {
       "source": "/parkinsons-disease-care-in-bangalore",
-      "destination": "/blog/parkinsons-disease-care-home-bangalore",
+      "destination": "/parkinsons-care-bangalore",
       "permanent": true
     },
     {
       "source": "/parkinsons-disease-care-in-bangalore/",
-      "destination": "/blog/parkinsons-disease-care-home-bangalore",
+      "destination": "/parkinsons-care-bangalore",
       "permanent": true
     },
     {
       "source": "/patient-care-taker-bangalore-contact-number",
-      "destination": "/home-nursing-services-bangalore",
+      "destination": "/caretaker-at-home-bangalore",
       "permanent": true
     },
     {
       "source": "/patient-care-taker-bangalore-contact-number/",
-      "destination": "/home-nursing-services-bangalore",
+      "destination": "/caretaker-at-home-bangalore",
       "permanent": true
     },
     {
@@ -2065,12 +2065,12 @@
     },
     {
       "source": "/stroke-rehabilitation-in-bangalore",
-      "destination": "/care-guides/stroke-paralysis-coma-rehabilitation-bangalore",
+      "destination": "/stroke-paralysis-care-bangalore",
       "permanent": true
     },
     {
       "source": "/stroke-rehabilitation-in-bangalore/",
-      "destination": "/care-guides/stroke-paralysis-coma-rehabilitation-bangalore",
+      "destination": "/stroke-paralysis-care-bangalore",
       "permanent": true
     },
     {
@@ -2281,6 +2281,16 @@
     {
       "source": "/wound-dressing-bangalore/",
       "destination": "/wound-care-in-bangalore",
+      "permanent": true
+    },
+    {
+      "source": "/care-guides/stroke-paralysis-coma-rehabilitation-bangalore",
+      "destination": "/stroke-paralysis-care-bangalore",
+      "permanent": true
+    },
+    {
+      "source": "/care-guides/diabetic-oxygen-supportive-care-bangalore",
+      "destination": "/diabetic-care-bangalore",
       "permanent": true
     }
   ],

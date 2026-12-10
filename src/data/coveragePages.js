@@ -7,22 +7,6 @@ export const COVERAGE_PAGES = {
     sections: [['Female nurse for home care in Bangalore', 'Many families prefer a female nurse for elderly mothers, bathing and personal hygiene. Ask for a female nurse when you share the care need; availability is confirmed for your area and shift.'], ['Male nurse for home care in Bangalore', 'A male nurse is often requested for elderly fathers, heavier patients who need lifting and transfers, or post-surgery and bedridden care. The nurse’s qualification is matched to the clinical tasks.'], ['Choose the right nurse support', 'Clarify whether the patient needs daily assistance, medication support, wound care, catheter care, feeding-tube support, mobility help, or post-surgery observation.'], ['Plan the shift', 'Ask about 12-hour, night, or 24-hour coverage, handover notes, replacement arrangements, and the expected start date.'], ['Confirm the scope', 'Request a written care plan that lists included tasks, exclusions, equipment, travel, and escalation contacts.']],
     keywords: ['female nurse for home care Bangalore', 'male nurse for home care Bangalore', 'home nursing services Bangalore']
   },
-  'stroke-paralysis-coma-rehabilitation-bangalore': {
-    title: 'Stroke, Paralysis and Coma Patient Care in Bangalore',
-    description: 'Home nursing and rehabilitation planning for stroke, paralysis, coma recovery, and bedridden patients in Bangalore. Discuss nursing tasks and escalation needs.',
-    heading: 'Stroke, Paralysis and Coma Patient Care in Bangalore',
-    intro: 'Recovery support should follow the treating clinician’s plan. Families can discuss nursing supervision, mobility assistance, nutrition, skin care, and rehabilitation coordination.',
-    sections: [['Stroke rehabilitation in Bangalore', 'Stroke rehabilitation at home or at our Kothanur facility follows the neurologist’s plan: safe positioning, help with walking and transfers, swallowing precautions, physiotherapy coordination and daily nursing checks.'], ['Paralysis care in Bangalore', 'Paralysed patients need repositioning to prevent bedsores, help with hygiene and toileting, feeding support and exercises to keep joints moving, with a nurse or caretaker matched to their needs.'], ['Coma patient care', 'Patients in a coma or minimally responsive state need 24-hour nursing for airway, feeding tube, catheter, skin care and positioning, following hospital instructions.'], ['Post-hospital planning', 'Share the discharge summary, medication list, mobility restrictions, feeding instructions, and follow-up schedule before care begins.'], ['Daily nursing needs', 'Discuss repositioning, hygiene, vitals observation, continence support, pressure-injury prevention, and caregiver handover.'], ['Rehabilitation coordination', 'Ask how physiotherapy, occupational therapy, speech therapy, transport, and emergency escalation will be coordinated.']],
-    keywords: ['paralysis care in Bangalore', 'stroke rehabilitation in Bangalore', 'coma patient care in Bangalore']
-  },
-  'diabetic-oxygen-supportive-care-bangalore': {
-    title: 'Diabetic Care at Home in Bangalore',
-    description: 'Home-care planning for older adults who need diabetic monitoring, oxygen-support coordination, medication routines, and daily nursing assistance in Bangalore.',
-    heading: 'Diabetic Care at Home in Bangalore',
-    intro: 'Diabetes and oxygen needs should be managed under a clinician’s instructions. Families can use this guide to prepare information for a safe home-care discussion.',
-    sections: [['Prepare the clinical information', 'Keep the medication list, monitoring schedule, oxygen prescription, device details, diet instructions, and emergency numbers available.'], ['Discuss home routines', 'Clarify glucose checks, meals, mobility, oxygen safety, sleep support, hygiene, and observation responsibilities.'], ['Set escalation rules', 'Ask the care team which symptoms require an immediate clinician call, ambulance support, or hospital transfer.']],
-    keywords: ['diabetic care in Bangalore', 'diabetic care at home Bangalore']
-  },
   'affordable-free-old-age-homes-bangalore': {
     title: 'Affordable and Free Old Age Homes in Bangalore',
     description: 'How to compare paid, affordable, charitable and trust-run old age homes in Bangalore, with questions to ask about eligibility and fees.',

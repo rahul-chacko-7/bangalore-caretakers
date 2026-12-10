@@ -22,6 +22,124 @@ const PROCEDURE_RELATED = [
 const withoutSelf = (links, slug) => links.filter(link => link.to !== `/${slug}`);
 
 export const LANDING_PAGES = {
+  'caretaker-at-home-bangalore': {
+    title: 'Caretaker at Home in Bangalore | 8, 12 & 24-Hour Shifts',
+    description: 'Trained caretakers at home in Bangalore for elderly, bedridden and post-hospital patients. 8, 12 or 24-hour shifts with a written care plan. Call 77605 06666.',
+    eyebrow: 'Home care',
+    h1: 'Caretaker at Home in Bangalore',
+    intro: [
+      'Looking for a care taker at home in Bangalore? A trained caretaker at home helps an elderly parent or recovering patient with bathing, meals, medicines on time, walking and company, so the family can work, sleep and stay patient.',
+      'Bangalore Care Takers sends caretakers to homes across Bangalore in 8 to 10-hour, 12-hour and 24-hour shifts, with a written care plan before care starts.'
+    ],
+    sections: [
+      { h: 'What a home caretaker does', list: ['Bathing, grooming, dressing and toilet help', 'Medicines given on time from the doctor’s chart', 'Meals, feeding support and fluids', 'Walking support, transfers and fall prevention', 'Turning bedridden patients and skin checks', 'Company, simple activities and updates to the family'] },
+      { h: 'Typical monthly cost in Bangalore', p: 'Our caretaker charges depend on the hours and the patient’s needs: 8 to 10 hours ₹15,000 to ₹25,000, 12 hours ₹20,000 to ₹35,000, and 24-hour live-in care ₹30,000 to ₹60,000 a month. Medical tasks such as injections, IV or tracheostomy care need a nurse and cost more.' },
+      { h: 'Caretaker or nurse?', p: 'Book a caretaker for daily living help: bathing, feeding, walking and company. Book a nurse when the patient needs injections, wound dressing, catheter, feeding-tube or tracheostomy care. We will tell you honestly which fits after the assessment.' },
+      { h: 'Choosing the right shift', list: ['8 to 10 hours: family is home at night and the patient sleeps through', '12 hours: day cover while family works, or night cover so the family can sleep', '24 hours: bedridden, dementia with night wandering, or just home after ICU or surgery'] }
+    ],
+    faqs: [
+      { q: 'How much does a caretaker at home cost in Bangalore?', a: 'Our caretaker charges are about ₹15,000 to ₹25,000 a month for 8 to 10 hours, ₹20,000 to ₹35,000 for 12 hours, and ₹30,000 to ₹60,000 for 24-hour care, depending on the patient’s needs.' },
+      { q: 'Do you provide male and female caretakers?', a: 'Yes. Tell us your preference when you call and we will match accordingly.' },
+      { q: 'Which areas of Bangalore do you cover?', a: 'We provide home caretakers across Bangalore. Call 77605 06666 with your area to check availability.' },
+      { q: 'What happens if the caretaker takes leave?', a: 'Ask us to include relief cover in the written care plan so care is not interrupted.' }
+    ],
+    related: [
+      { to: '/home-nursing-services-bangalore', label: 'Home nursing services' },
+      { to: '/bedridden-patient-care-bangalore', label: 'Bedridden patient care' },
+      { to: '/elderly-care-in-bangalore', label: 'Elder care services' },
+      { to: '/blog/12-hour-vs-24-hour-home-nursing-bangalore', label: '12-hour vs 24-hour care guide' }
+    ],
+    service: 'Caretaker at home'
+  },
+
+  'parkinsons-care-bangalore': {
+    title: "Parkinson's Care in Bangalore | Care Home & Home Nursing",
+    description: "Parkinson's care in Bangalore at home or in our Kothanur care home near Hennur and Hebbal: medicine timing, fall prevention, physiotherapy and 24/7 staff.",
+    eyebrow: 'Neurological care',
+    h1: "Parkinson's Care in Bangalore",
+    intro: [
+      "Parkinson's changes slowly, and so does the care a person needs. Early on it is medicine timing and exercise; later it can mean help with every meal, every transfer and every night.",
+      "Bangalore Care Takers provides Parkinson's care at home across Bangalore and in our care home in Kothanur, North Bangalore, close to Hennur, Hebbal, Thanisandra and Yelahanka."
+    ],
+    sections: [
+      { h: "Daily Parkinson's care", list: ['Tablets given at exactly the prescribed times', 'Fall prevention while walking, turning and using the toilet', 'Physiotherapy and daily stretching to ease stiffness', 'Soft or chopped diet and supervised meals when swallowing is harder', 'Watching for confusion, low mood, constipation and sleep problems', 'Regular updates to the family and neurologist'] },
+      { h: 'Care by stage', list: ['Early: medicine reminders, daily walks, exercise', 'Middle: a caretaker for bathing and walking, fall-proofing the home', 'Advanced: 24-hour care, help with every transfer, bed-sore prevention'] },
+      { h: "Parkinson's care home near you", p: 'When falls become frequent, nights are disturbed, or the main caregiver is exhausted, a care home with trained staff on every shift is often safer. Families are welcome to visit our Kothanur home before deciding.' }
+    ],
+    faqs: [
+      { q: "Do you have a Parkinson's care home near me?", a: 'Our care home is in Kothanur, North Bangalore, easy to reach from Hennur, Hebbal, Thanisandra and Yelahanka. We also provide care at home across Bangalore.' },
+      { q: "Why does medicine timing matter in Parkinson's?", a: 'A late dose can bring back stiffness, freezing and falls. Our staff follow a written medicine chart for every dose.' },
+      { q: 'Is physiotherapy included?', a: 'Physiotherapy and daily exercises are part of the care plan; ask us for the details for your parent.' },
+      { q: "Can you care for Parkinson's with dementia?", a: 'Yes. Memory changes are common in later Parkinson’s, and our dementia-trained staff support both.' }
+    ],
+    related: [
+      { to: '/dementia-alzheimers-care-bangalore', label: "Dementia & Alzheimer's care" },
+      { to: '/stroke-paralysis-care-bangalore', label: 'Stroke & paralysis care' },
+      { to: '/bedridden-patient-care-bangalore', label: 'Bedridden patient care' },
+      { to: '/blog/parkinsons-disease-care-home-bangalore', label: "Parkinson's care guide" }
+    ],
+    service: "Parkinson's care"
+  },
+
+  'diabetic-care-bangalore': {
+    title: 'Diabetic Care in Bangalore | Sugar, Insulin & Foot Care',
+    description: 'Diabetic care for seniors in Bangalore: sugar checks, insulin on time, diabetic diet, foot and wound care by trained nurses at home or in our Kothanur care home.',
+    eyebrow: 'Chronic care',
+    h1: 'Diabetic Care in Bangalore',
+    intro: [
+      'For many older adults, diabetes is controlled on paper but slips at home: a missed insulin dose, a skipped meal, or a small foot wound that goes unnoticed.',
+      'Bangalore Care Takers provides diabetic care at home across Bangalore and in our Kothanur care home, with daily routines a nurse or caretaker follows and records.'
+    ],
+    sections: [
+      { h: 'What diabetic care includes', list: ['Blood sugar checks at the times the doctor advises, with a written log', 'Insulin and tablets given on time', 'Diabetic-friendly meals and snacks', 'Daily foot checks and early wound care', 'Watching for low-sugar signs: sweating, shaking, confusion', 'Sharing the sugar log with the treating doctor'] },
+      { h: 'When to call the doctor', p: 'Very high or very low readings, a foot wound that is red, swollen or not healing, vomiting, or sudden confusion need the doctor the same day. Our staff escalate these straight away.' },
+      { h: 'Diabetic care with other conditions', p: 'Many residents also have high BP, kidney disease, stroke or dementia. The care plan covers all conditions together, not diabetes alone.' }
+    ],
+    faqs: [
+      { q: 'Can your nurses give insulin at home?', a: 'Yes. Trained nurses give insulin as prescribed and keep a sugar log for the doctor.' },
+      { q: 'Do you care for diabetic foot wounds?', a: 'Yes. We provide wound dressing and foot care and escalate to the doctor when needed.' },
+      { q: 'Is diabetic care available in your old age home?', a: 'Yes. Residents get sugar monitoring, medicines on time and diabetic meals.' },
+      { q: 'Which areas do you cover?', a: 'Home care across Bangalore; our residential care home is in Kothanur, North Bangalore.' }
+    ],
+    related: [
+      { to: '/wound-care-in-bangalore', label: 'Wound care and dressing' },
+      { to: '/home-nursing-services-bangalore', label: 'Home nursing services' },
+      { to: '/oxygen-supportive-care-bangalore', label: 'Oxygen supportive care' },
+      { to: '/old-age-homes-bangalore', label: 'Old age home with medical facilities' }
+    ],
+    service: 'Diabetic care'
+  },
+
+  'stroke-paralysis-care-bangalore': {
+    title: 'Stroke Rehabilitation & Paralysis Care in Bangalore',
+    description: 'Stroke rehabilitation, paralysis care and coma patient care in Bangalore: physiotherapy, bed-sore prevention, feeding and 24/7 nursing at home or in Kothanur.',
+    eyebrow: 'Rehabilitation',
+    h1: 'Stroke Rehabilitation and Paralysis Care in Bangalore',
+    intro: [
+      'After a stroke, the first months matter most for recovery, and a person who is weak on one side, bedridden or in a low-response state needs careful daily nursing.',
+      'Bangalore Care Takers provides stroke rehabilitation, paralysis care and coma patient care at home across Bangalore and in our Kothanur care home.'
+    ],
+    sections: [
+      { h: 'Stroke rehabilitation', list: ['Physiotherapy sessions plus daily practice with a caretaker', 'Practising real tasks: sitting up, standing, transfers, walking', 'Swallowing precautions and soft diet as advised', 'BP, sugar and blood-thinner medicines on time', 'Progress reviews with the family and doctor'] },
+      { h: 'Paralysis and bedridden care', list: ['Turning every two hours to prevent bed sores', 'Air mattress, skin checks and hygiene', 'Supporting the weak arm and leg correctly', 'Catheter, diaper and bowel care', 'Feeding support, including feeding tubes'] },
+      { h: 'Coma patient care', p: 'For patients in a coma or low-response state, nurses provide airway and tube care, positioning, feeding-tube care, hygiene and close monitoring, following the treating doctor’s plan and escalating changes straight away.' },
+      { h: 'Warning signs of another stroke', p: 'Sudden face drooping, arm weakness or slurred speech means go to hospital immediately. Our staff are trained to act on these signs without delay.' }
+    ],
+    faqs: [
+      { q: 'Do you provide stroke rehabilitation at home?', a: 'Yes. Physiotherapy and nursing support can be arranged at home across Bangalore.' },
+      { q: 'Can paralysed or bedridden patients stay at your care home?', a: 'Yes. Our Kothanur care home has 24/7 staff for bedridden and paralysis patients.' },
+      { q: 'Do you care for coma patients?', a: 'Yes, with nurses for tube, feeding and positioning care, following the doctor’s plan.' },
+      { q: 'How long does stroke recovery take?', a: 'It differs for each person. We review progress regularly and adjust the plan with the family and doctor.' }
+    ],
+    related: [
+      { to: '/rehabilitation-centre-bangalore', label: 'Rehabilitation centre' },
+      { to: '/post-surgery-rehabilitation-care', label: 'Post-surgery care' },
+      { to: '/bedridden-patient-care-bangalore', label: 'Bedridden patient care' },
+      { to: '/feeding-tube-care-in-bangalore', label: 'Feeding tube care' }
+    ],
+    service: 'Stroke rehabilitation and paralysis care'
+  },
+
   'best-old-age-home-services-in-bangalore': {
     title: 'Best Old Age Homes in Bangalore: How to Compare',
     description: 'How to compare the best old age homes in Bangalore on nursing, medical support, safety, dementia care and cost, and what our Kothanur home offers.',
@@ -268,10 +386,10 @@ export const LANDING_PAGES = {
   },
 
   'home-for-24-hour-nursing-care-in-bangalore': {
-    title: '24-Hour Nursing Home in Bangalore | Skilled Nursing',
+    title: 'Nursing Home in Bangalore | 24-Hour Skilled Nursing',
     description: '24-hour nursing home and skilled nursing facility in Bangalore: continuous nursing supervision, medicines, rehabilitation and bedridden care.',
     eyebrow: '24/7 nursing',
-    h1: '24-Hour Nursing Home in Bangalore – Skilled Nursing Care',
+    h1: 'Nursing Home in Bangalore with 24-Hour Skilled Nursing',
     intro: [
       'When a loved one needs constant medical attention, choosing the right 24-hour nursing home in Bangalore is one of the most important decisions a family makes.',
       'Our Kothanur facility combines a home-like setting with the safety of a 24-hour skilled nursing facility: continuous monitoring, timely medicines and dignified care, every day.'

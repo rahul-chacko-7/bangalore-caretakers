@@ -326,6 +326,6 @@ ${CALL}`,
 </table>
 <h2>Signs of another stroke: act fast</h2>
 <p>Sudden face drooping, arm weakness or slurred speech means go to hospital immediately. Time matters.</p>
-<p>More on our ${link('/rehabilitation-centre-bangalore', 'rehabilitation centre')}, ${link('/bedridden-patient-care-bangalore', 'bedridden patient care')} and the ${link('/care-guides/stroke-paralysis-coma-rehabilitation-bangalore', 'stroke and paralysis care guide')}.</p>
+<p>More on our ${link('/rehabilitation-centre-bangalore', 'rehabilitation centre')}, ${link('/bedridden-patient-care-bangalore', 'bedridden patient care')} and the ${link('/stroke-paralysis-care-bangalore', 'stroke and paralysis care guide')}.</p>
 ${CALL}`,
 };

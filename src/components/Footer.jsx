@@ -78,7 +78,7 @@ export default function Footer({ onOpenInquiry }) {
                 </Link>
               </li>
               <li><Link to="/care-guides/home-nurses-male-female-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Male & Female Home Nurses</Link></li>
-              <li><Link to="/care-guides/stroke-paralysis-coma-rehabilitation-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Stroke & Paralysis Care</Link></li>
+              <li><Link to="/stroke-paralysis-care-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Stroke & Paralysis Care</Link></li>
               <li><Link to="/elderly-care-in-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Elder Care Services</Link></li>
               <li><Link to="/home-for-24-hour-nursing-care-in-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> 24-Hour Nursing Home</Link></li>
               <li><Link to="/bedridden-patient-care-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Bedridden Patient Care</Link></li>

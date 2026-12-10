@@ -64,6 +64,10 @@ export default function App() {
               <Route path="/post-surgery-rehabilitation-care" element={<PostSurgeryCarePage onOpenInquiry={() => handleOpenInquiry('Post Surgery Care')} />} />
               <Route path="/specialized-nursing-care" element={<SpecializedNursingPage onOpenInquiry={() => handleOpenInquiry('Specialized Nursing')} />} />
               {/* Pages kept at their original bangalorecaretakers.in URLs (src/data/landingPages.js) */}
+              <Route path="/caretaker-at-home-bangalore" element={<LandingPage slug="caretaker-at-home-bangalore" onOpenInquiry={() => handleOpenInquiry('Caretaker at home')} />} />
+              <Route path="/parkinsons-care-bangalore" element={<LandingPage slug="parkinsons-care-bangalore" onOpenInquiry={() => handleOpenInquiry("Parkinson's care")} />} />
+              <Route path="/diabetic-care-bangalore" element={<LandingPage slug="diabetic-care-bangalore" onOpenInquiry={() => handleOpenInquiry('Diabetic care')} />} />
+              <Route path="/stroke-paralysis-care-bangalore" element={<LandingPage slug="stroke-paralysis-care-bangalore" onOpenInquiry={() => handleOpenInquiry('Stroke and paralysis care')} />} />
               <Route path="/best-old-age-home-services-in-bangalore" element={<LandingPage slug="best-old-age-home-services-in-bangalore" onOpenInquiry={() => handleOpenInquiry()} />} />
               <Route path="/elderly-care-in-bangalore" element={<LandingPage slug="elderly-care-in-bangalore" onOpenInquiry={() => handleOpenInquiry()} />} />
               <Route path="/home-for-24-hour-nursing-care-in-bangalore" element={<LandingPage slug="home-for-24-hour-nursing-care-in-bangalore" onOpenInquiry={() => handleOpenInquiry()} />} />

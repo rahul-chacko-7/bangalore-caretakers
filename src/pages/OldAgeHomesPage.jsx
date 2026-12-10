@@ -55,7 +55,7 @@ export default function OldAgeHomesPage({ onOpenInquiry }) {
   return (
     <>
       <SEO
-        title="Old Age Home in Kothanur, Bangalore | 24/7 Nursing Care"
+        title="Old Age Home with Medical Facilities in Bangalore"
         description="Residential elderly care in Kothanur, Bangalore with 24/7 nursing, dementia support and doctor coordination. See typical monthly fees and book a facility visit."
         keywords={[
           "Old Age Homes in Bangalore",
@@ -81,7 +81,7 @@ export default function OldAgeHomesPage({ onOpenInquiry }) {
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight leading-tight">
-            <span className="text-amber-400">Old Age Home in Bangalore</span> with 24/7 Nursing & Medical Care
+            <span className="text-amber-400">Old Age Home with Medical Facilities</span> and 24/7 Nursing Care in Bangalore
           </h1>
 
           <p className="text-slate-300 text-base sm:text-lg max-w-3xl leading-relaxed">
