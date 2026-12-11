@@ -23,6 +23,8 @@ export default function AboutPage({ onOpenInquiry }) {
           <h2 id="facts-heading" className="text-2xl font-black text-slate-900">Bangalore Care Takers at a glance</h2>
           <dl className="grid sm:grid-cols-[12rem_1fr] gap-x-6 gap-y-2 text-slate-700">
             <dt className="font-bold text-slate-900">What we do</dt><dd>Residential elderly care home and home nursing / caretaker services</dd>
+            <dt className="font-bold text-slate-900">Serving Bangalore since</dt><dd>2016</dd>
+            <dt className="font-bold text-slate-900">Care staff</dt><dd>GNM, ANM and BSc Nursing professionals, supported by trained caregivers and attendants</dd>
             <dt className="font-bold text-slate-900">Care home location</dt><dd>206, BCT Nagar, Athmavidyanagar Layout, Kothanur Post, Doddagubbi Road, Bengaluru 560077</dd>
             <dt className="font-bold text-slate-900">Home care area</dt><dd>Across Bangalore</dd>
             <dt className="font-bold text-slate-900">Availability</dt><dd>Phone lines open 24/7; staff on duty round the clock at the care home</dd>

@@ -3,6 +3,7 @@ import { Phone, ShieldCheck, Heart, Stethoscope, CheckCircle, Building } from 'l
 import SEO from '../components/SEO';
 import TrustBadges from '../components/TrustBadges';
 import FAQSection from '../components/FAQSection';
+import ComparisonTable from '../components/ComparisonTable';
 import { GENERAL_INFO } from '../data/keywordsData';
 import ServiceDetails from '../components/ServiceDetails';
 
@@ -201,6 +202,18 @@ export default function OldAgeHomesPage({ onOpenInquiry }) {
       </section>
 
       <ServiceDetails service="old-age-homes" />
+      <ComparisonTable id="compare-heading" title="Old age home or care at home: how they compare"
+        intro="Families in Bangalore usually choose between a residential care home and a caretaker or nurse at home. This is how the two compare for most seniors."
+        head={['', 'Old age home (Kothanur)', 'Caretaker or nurse at home']}
+        rows={[
+          ['Staff at night', 'Staff on duty every night', 'Only with a night or 24-hour shift'],
+          ['Meals, laundry, cleaning', 'Included in the stay', 'Arranged by the family'],
+          ['Company', 'Other residents and daily activities', 'Family and the caretaker'],
+          ['Nursing tasks', 'Nurses available for injections, wounds, catheter and tube care', 'A nurse must be booked separately'],
+          ['Family workload', 'Visits and coordination', 'Managing staff, supplies and the house'],
+          ['Typical cost', 'Depends on room and care level; ask for a written quote', '₹15,000–₹60,000 a month for a caretaker, by hours'],
+        ]}
+        note="Caretaker charges are Bangalore Care Takers' typical monthly ranges for 8–10, 12 and 24-hour shifts. Care home fees are quoted after an assessment." />
       <FAQSection faqs={oldAgeFaqs} title="Old Age Homes in Bangalore - Frequently Asked Questions" />
     </>
   );

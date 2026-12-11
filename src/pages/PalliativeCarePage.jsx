@@ -2,6 +2,7 @@ import { Phone, Heart, ShieldCheck, Stethoscope, Activity } from 'lucide-react';
 import SEO from '../components/SEO';
 import TrustBadges from '../components/TrustBadges';
 import FAQSection from '../components/FAQSection';
+import ComparisonTable from '../components/ComparisonTable';
 import Sources from '../components/Sources';
 import { HEALTH_SOURCES } from '../data/healthSources';
 import { GENERAL_INFO } from '../data/keywordsData';
@@ -150,6 +151,17 @@ export default function PalliativeCarePage({ onOpenInquiry }) {
       </section>
 
       <ServiceDetails service="palliative" />
+      <ComparisonTable id="palliative-compare-heading" title="Palliative care at home or in a care centre"
+        intro="Both settings give comfort-focused care. The right choice depends on how often nursing is needed and how much the family can manage."
+        head={['', 'At home', 'At our Kothanur care home']}
+        rows={[
+          ['Setting', 'Familiar room, family close by', 'Calm room with staff on every shift'],
+          ['Nursing', 'Nurse visits or 12/24-hour nursing shifts', 'Nurses and caregivers round the clock'],
+          ['Supplies and equipment', 'Family arranges, with our guidance', 'Arranged for you'],
+          ['Best when', 'Symptoms are mostly controlled', 'Nursing is needed every few hours or nights are hard'],
+          ['Family role', 'Hands-on, supported by the nurse', 'Visiting and decision-making'],
+        ]}
+        note="Pain and symptom medicines are always given as prescribed by the treating doctor." />
       <FAQSection faqs={palliativeFaqs} title="Palliative & Cancer Care - FAQ" />
       <Sources items={HEALTH_SOURCES.palliative} />
     </>

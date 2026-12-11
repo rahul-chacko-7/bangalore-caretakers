@@ -4,6 +4,7 @@ import SEO from '../components/SEO';
 import TrustBadges from '../components/TrustBadges';
 import FAQSection from '../components/FAQSection';
 import { GENERAL_INFO } from '../data/keywordsData';
+import { LOCAL_DETAILS } from '../data/localDetails';
 
 const NEIGHBORHOOD_DATA = {
   "indiranagar": {
@@ -135,6 +136,22 @@ export default function NeighborhoodCarePage({ localityKey, onOpenInquiry }) {
               <p className="text-sm text-slate-600">Discuss memory care and palliative support, including the clinical coordination and supervision available for your situation.</p>
               <Link to="/dementia-alzheimers-care-bangalore" className="text-xs font-bold text-teal-700 block pt-2">Learn More →</Link>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-14 bg-white" aria-labelledby="local-details-heading">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+          <h2 id="local-details-heading" className="text-2xl font-black text-slate-900">Elderly care for families in {data.name}</h2>
+          {(LOCAL_DETAILS[localityKey] || []).map(([h, p]) => (
+            <div key={h} className="space-y-2">
+              <h3 className="text-xl font-bold text-slate-900">{h}</h3>
+              <p className="text-slate-700 leading-relaxed">{p}</p>
+            </div>
+          ))}
+          <div className="space-y-2">
+            <h3 className="text-xl font-bold text-slate-900">Caretaker charges</h3>
+            <p className="text-slate-700 leading-relaxed">Typical monthly caretaker charges across Bangalore are ₹15,000 to ₹25,000 for 8 to 10 hours, ₹20,000 to ₹35,000 for 12 hours and ₹30,000 to ₹60,000 for 24-hour care. Nursing procedures cost more. You receive the exact fee in a written care plan before care starts. See <Link className="font-bold text-teal-700 underline" to="/caretaker-at-home-bangalore">caretaker at home</Link>.</p>
           </div>
         </div>
       </section>

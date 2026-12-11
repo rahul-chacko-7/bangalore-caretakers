@@ -1,6 +1,8 @@
 import { Briefcase } from 'lucide-react';
 import SEO from '../components/SEO';
+import { Link } from 'react-router-dom';
 import { GENERAL_INFO } from '../data/keywordsData';
+import FAQSection from '../components/FAQSection';
 
 export default function JobsPage() {
 
@@ -58,6 +60,41 @@ export default function JobsPage() {
 
         </div>
       </section>
+      <section className="py-14 bg-slate-50 border-t border-slate-200">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div className="space-y-3">
+            <h2 className="text-2xl font-black text-slate-900">Open roles</h2>
+            <ul className="list-disc pl-5 space-y-2 text-slate-700">
+              <li><strong>Caretakers (male and female):</strong> bathing, feeding, walking support, medicines on time and company for elderly and bedridden patients.</li>
+              <li><strong>Home nurses (GNM, ANM, B.Sc Nursing):</strong> injections, wound dressing, catheter, feeding-tube and tracheostomy care at patients' homes.</li>
+              <li><strong>Dementia care attendants:</strong> calm routines, safety and personal care for residents living with memory loss.</li>
+              <li><strong>Care home staff:</strong> nursing and caregiving duty at our residential care home in Kothanur, North Bangalore.</li>
+            </ul>
+          </div>
+          <div className="space-y-3">
+            <h2 className="text-2xl font-black text-slate-900">Shifts and places of work</h2>
+            <p className="text-slate-700 leading-relaxed">Caretaker and nursing jobs in Bangalore are offered as 12-hour day or night shifts and 24-hour live-in duty. You may work at patients' homes across Bangalore or at our Kothanur care home. Tell us which shifts and areas suit you when you call.</p>
+          </div>
+          <div className="space-y-3">
+            <h2 className="text-2xl font-black text-slate-900">Training for new caregivers</h2>
+            <p className="text-slate-700 leading-relaxed">New to elderly care? Our <Link className="font-bold text-teal-700 underline" to="/care-giver-training-center-in-bangalore">caregiver training centre</Link> teaches safe transfers, hygiene, feeding, bed-sore prevention and how to care for dementia and bedridden patients.</p>
+          </div>
+          <div className="space-y-3">
+            <h2 className="text-2xl font-black text-slate-900">How to apply</h2>
+            <ol className="list-decimal pl-5 space-y-2 text-slate-700">
+              <li>Call {GENERAL_INFO.phone} and tell us the role, your qualification and experience.</li>
+              <li>Come for an interview with your ID and certificates (nurses: registration and nursing certificate).</li>
+              <li>Start with a supervised first assignment matched to your skills.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+      <FAQSection faqs={[
+        { q: 'Do you hire caretakers without nursing qualifications?', a: 'Yes. Caretaker roles focus on daily personal care; training is available for people new to elderly care.' },
+        { q: 'Which nursing qualifications do you accept?', a: 'GNM, ANM and B.Sc Nursing. Bring your registration and certificates to the interview.' },
+        { q: 'Are male and female caregivers both hired?', a: 'Yes. Families request both, so we hire male and female caretakers and nurses.' },
+        { q: 'Where will I work?', a: "At patients' homes across Bangalore or at our care home in Kothanur, North Bangalore." },
+      ]} title="Caretaker and nursing jobs - FAQ" />
     </>
   );
 }

@@ -2,6 +2,7 @@ import { Phone, ShieldCheck, Heart, Stethoscope, UserCheck, Clock, CheckCircle }
 import SEO from '../components/SEO';
 import TrustBadges from '../components/TrustBadges';
 import FAQSection from '../components/FAQSection';
+import ComparisonTable from '../components/ComparisonTable';
 import { GENERAL_INFO } from '../data/keywordsData';
 import ServiceDetails from '../components/ServiceDetails';
 
@@ -213,6 +214,15 @@ export default function HomeNursingPage({ onOpenInquiry }) {
       </section>
 
       <ServiceDetails service="home-nursing" />
+      <ComparisonTable id="shift-cost-heading" title="Home nursing and caretaker charges in Bangalore"
+        intro="The monthly charge depends on the hours of cover and whether the patient needs a caretaker for daily help or a nurse for medical procedures."
+        head={['Shift', 'Best for', 'Typical caretaker charge per month']}
+        rows={[
+          ['8 to 10 hours', 'Day help while family works; patient sleeps through the night', '₹15,000 – ₹25,000'],
+          ['12 hours (day or night)', 'Day cover, or night cover so the family can sleep', '₹20,000 – ₹35,000'],
+          ['24 hours (live-in)', 'Bedridden patients, dementia with night wandering, after ICU or major surgery', '₹30,000 – ₹60,000'],
+        ]}
+        note="Nursing procedures such as injections, IV, tracheostomy, catheter or feeding-tube care need a qualified nurse and cost more. The exact fee is given in a written care plan before care starts." />
       <FAQSection faqs={nursingFaqs} title="Home Nursing Services Bangalore - FAQ" />
     </>
   );
