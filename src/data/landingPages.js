@@ -47,7 +47,9 @@ export const LANDING_PAGES = {
       { to: '/home-nursing-services-bangalore', label: 'Home nursing services' },
       { to: '/bedridden-patient-care-bangalore', label: 'Bedridden patient care' },
       { to: '/elderly-care-in-bangalore', label: 'Elder care services' },
-      { to: '/blog/12-hour-vs-24-hour-home-nursing-bangalore', label: '12-hour vs 24-hour care guide' }
+      { to: '/blog/12-hour-vs-24-hour-home-nursing-bangalore', label: '12-hour vs 24-hour care guide' },
+      { to: '/blog/home-attendant-for-elderly-bangalore-cost-per-month', label: 'Home attendant cost per month' },
+      { to: '/blog/12-hour-home-care-duty-bangalore', label: '12-hour duty home care' }
     ],
     service: 'Caretaker at home',
     sources: 'ageing'

@@ -1,6 +1,186 @@
 import { BLOG_EXTRAS } from './blogExtras.js';
 export const BLOG_POSTS = [
   {
+    id: 'home-attendant-for-elderly-bangalore-cost-per-month',
+    slug: 'home-attendant-for-elderly-bangalore-cost-per-month',
+    title: 'Home Attendant for Elderly in Bangalore: Cost per Month (2026)',
+    excerpt: 'What a home attendant for an elderly parent costs in Bangalore for 8, 12 and 24-hour care, what the fee includes, the extras families forget, and how to choose.',
+    category: 'Home Care Costs',
+    date: 'December 11, 2026',
+    readTime: '7 min read',
+    author: 'Bangalore Care Takers care team',
+    image: '/assets/caring-hands.webp',
+    metaTitle: 'Home Attendant for Elderly in Bangalore: Cost per Month',
+    metaDescription: 'Home attendant for elderly in Bangalore costs about ₹15,000–₹60,000 a month by shift. See what is included, hidden extras, and attendant vs nurse.',
+    keywords: [
+      'home attendant for elderly in bangalore cost per month',
+      'home attendant for elderly bangalore',
+      'elderly attendant charges bangalore',
+      'caretaker for elderly at home cost bangalore',
+      'patient attendant at home bangalore price'
+    ],
+    content: `
+      <p><strong>Short answer:</strong> a home attendant for an elderly parent in Bangalore typically costs <strong>₹15,000 to ₹25,000 a month for 8 to 10 hours a day</strong>, <strong>₹20,000 to ₹35,000 for a 12-hour shift</strong> and <strong>₹30,000 to ₹60,000 for 24-hour live-in care</strong>. These are Bangalore Care Takers' own ranges. Where your parent falls in each range depends on how much physical help they need, not just the hours.</p>
+
+      <h2>Home attendant cost per month in Bangalore</h2>
+      <table>
+        <thead><tr><th>Shift</th><th>Monthly cost</th><th>About per day (30 days)</th><th>Suits</th></tr></thead>
+        <tbody>
+          <tr><td>8 to 10 hours</td><td>₹15,000 – ₹25,000</td><td>₹500 – ₹830</td><td>Day help while family works; parent sleeps well at night</td></tr>
+          <tr><td>12 hours (day or night)</td><td>₹20,000 – ₹35,000</td><td>₹670 – ₹1,170</td><td>Full day cover, or night cover so the family can sleep</td></tr>
+          <tr><td>24 hours (live-in)</td><td>₹30,000 – ₹60,000</td><td>₹1,000 – ₹2,000</td><td>Bedridden parents, dementia with night wandering, after ICU or surgery</td></tr>
+        </tbody>
+      </table>
+      <p>Per-day figures are the monthly range divided by 30, to help you compare with agencies that quote per shift or per day.</p>
+
+      <h2>What decides where you fall in the range</h2>
+      <ul>
+        <li><strong>How much lifting is needed.</strong> A parent who walks with support costs less than one who must be lifted, turned every two hours and changed in bed.</li>
+        <li><strong>Memory and behaviour.</strong> Dementia, confusion or night wandering needs more patience and attention, especially on night shifts.</li>
+        <li><strong>Diapers and toileting.</strong> Full incontinence care takes more time than help walking to the toilet.</li>
+        <li><strong>Male or female attendant.</strong> Availability can differ by area and shift; ask when you call.</li>
+        <li><strong>Medical tasks.</strong> An attendant does not give injections, IV drips, wound dressing, catheter, feeding-tube or tracheostomy care. Those need a qualified nurse, which costs more.</li>
+      </ul>
+
+      <h2>What a home attendant does (and does not do)</h2>
+      <table>
+        <thead><tr><th>Usually included</th><th>Needs a nurse instead</th></tr></thead>
+        <tbody>
+          <tr><td>Bathing, grooming, dressing</td><td>Injections and IV drips</td></tr>
+          <tr><td>Toilet help, diaper changes, bed-bath</td><td>Wound and bed-sore dressing</td></tr>
+          <tr><td>Feeding and fluids</td><td>Catheter insertion and care</td></tr>
+          <tr><td>Medicines given on time from the doctor's chart</td><td>Feeding-tube and tracheostomy care</td></tr>
+          <tr><td>Walking support, transfers, turning in bed</td><td>Oxygen and monitor management</td></tr>
+          <tr><td>Company, simple activities, updates to the family</td><td>Medical decisions of any kind</td></tr>
+        </tbody>
+      </table>
+      <p>Many families book an attendant every day and a nurse only for specific procedures. That mix usually costs far less than full-time nursing.</p>
+
+      <h2>Extra costs families forget to budget</h2>
+      <ul>
+        <li><strong>Food for the attendant.</strong> Live-in and 12-hour attendants usually need meals or tea; agree this at the start.</li>
+        <li><strong>A place to rest.</strong> A 24-hour attendant needs somewhere to sleep and short breaks during the day.</li>
+        <li><strong>Supplies.</strong> Diapers, wipes, gloves, underpads and creams are bought by the family.</li>
+        <li><strong>Equipment.</strong> A hospital bed, air mattress, commode chair or wheelchair, bought or rented.</li>
+        <li><strong>Nurse visits and physiotherapy</strong>, if the doctor prescribes them.</li>
+      </ul>
+
+      <h2>Agency or independent attendant?</h2>
+      <p>An independent attendant found through word of mouth may cost a little less, but the family handles verification, leave, replacement and any problems alone. Through an agency, you pay for screening, training, supervision and a replacement when the attendant is on leave or not a good fit. For a parent who cannot be left alone even for a day, that backup usually matters more than the price difference.</p>
+
+      <h2>Questions to ask before you book</h2>
+      <ol>
+        <li>Is the monthly fee fixed, and what exactly does it include?</li>
+        <li>What happens when the attendant takes leave? How fast is a replacement sent?</li>
+        <li>What training has the attendant had for bedridden or dementia care?</li>
+        <li>Who supervises the attendant, and how often will someone check in with us?</li>
+        <li>What is the notice period if we need to stop or change the shift?</li>
+      </ol>
+      <p>Ask for all of this in a written care plan before care starts.</p>
+
+      <h2>Home attendant or old age home?</h2>
+      <p>Once a parent needs 24-hour care, compare the full monthly cost of a live-in attendant, food, supplies and family time with a residential care home where staff work every shift and meals are included. Our <a href="/blog/home-care-vs-old-age-home-bangalore">home care vs old age home guide</a> walks through the decision, and you can see our <a href="/caretaker-at-home-bangalore">caretaker at home service</a> or visit our <a href="/old-age-homes-bangalore">Kothanur care home</a>.</p>
+
+      <p>Want an exact figure for your parent? Call <a href="tel:+917760506666">77605 06666</a> with their age, condition, the help needed each day and your area in Bangalore.</p>
+    `,
+    faq: [
+      { question: 'How much does a home attendant for elderly cost per month in Bangalore?', answer: 'At Bangalore Care Takers, about ₹15,000–₹25,000 a month for 8–10 hours, ₹20,000–₹35,000 for 12 hours and ₹30,000–₹60,000 for 24-hour live-in care, depending on how much help the parent needs.' },
+      { question: 'Can a home attendant give injections or dress wounds?', answer: 'No. Injections, IV drips, wound dressing, catheter, feeding-tube and tracheostomy care need a qualified nurse. An attendant handles daily personal care.' },
+      { question: 'Do I need to provide food for the attendant?', answer: 'Usually yes for 12-hour and live-in attendants. Agree on meals, tea and a place to rest before care starts.' },
+      { question: 'Is a 24-hour attendant cheaper than an old age home?', answer: 'Not always. Add food, supplies, equipment and replacement cover to the attendant fee, then compare with a care home quote that includes meals and staff on every shift.' }
+    ]
+  },
+  {
+    id: '12-hour-home-care-duty-bangalore',
+    slug: '12-hour-home-care-duty-bangalore',
+    title: '12-Hour Duty Home Care in Bangalore: Day vs Night Shift, Duties and Cost',
+    excerpt: 'How 12-hour home care duty works in Bangalore: day and night shift duties, a sample routine, monthly cost, and when 12 hours is enough or 24 hours is safer.',
+    category: 'Home Care Costs',
+    date: 'December 11, 2026',
+    readTime: '6 min read',
+    author: 'Bangalore Care Takers care team',
+    image: '/assets/nurse-patient-care.webp',
+    metaTitle: '12-Hour Duty Home Care in Bangalore: Shifts and Cost',
+    metaDescription: '12-hour home care duty in Bangalore: day vs night shift tasks, a sample routine, ₹20,000–₹35,000 monthly cost, and when to choose 24-hour care.',
+    keywords: [
+      '12hrs duty in home care services bangalore',
+      '12 hour home care bangalore',
+      '12 hour caretaker bangalore cost',
+      'night shift caretaker bangalore',
+      'day shift home attendant bangalore'
+    ],
+    content: `
+      <p><strong>In short:</strong> a 12-hour duty caretaker in Bangalore covers either the day (for example 8 am to 8 pm) or the night (8 pm to 8 am). At Bangalore Care Takers, 12-hour home care typically costs <strong>₹20,000 to ₹35,000 a month</strong>, depending on how much help your parent needs. Nursing procedures need a qualified nurse and cost more.</p>
+
+      <h2>Day shift or night shift?</h2>
+      <table>
+        <thead><tr><th></th><th>12-hour day shift</th><th>12-hour night shift</th></tr></thead>
+        <tbody>
+          <tr><td>Typical timing</td><td>8 am – 8 pm</td><td>8 pm – 8 am</td></tr>
+          <tr><td>Main tasks</td><td>Bath, meals, medicines, walking, appointments, company</td><td>Toilet help, diaper changes, turning, keeping the parent safe and calm</td></tr>
+          <tr><td>Best for</td><td>Families out at work all day</td><td>Families who are exhausted from broken sleep</td></tr>
+          <tr><td>Watch out for</td><td>Evening confusion after the attendant leaves</td><td>The attendant must stay awake and alert, not just sleep in the room</td></tr>
+        </tbody>
+      </table>
+
+      <h2>A sample 12-hour day shift routine</h2>
+      <ol>
+        <li><strong>8:00</strong> Handover from family: how the night went, any new symptoms.</li>
+        <li><strong>8:30</strong> Toilet, bath or bed-bath, fresh clothes, skin check.</li>
+        <li><strong>9:30</strong> Breakfast and morning medicines from the doctor's chart.</li>
+        <li><strong>11:00</strong> Short walk or exercises the physiotherapist prescribed; fluids.</li>
+        <li><strong>13:00</strong> Lunch, medicines, rest; turning every two hours if bedridden.</li>
+        <li><strong>16:00</strong> Tea, a familiar activity, company; sunlight if possible.</li>
+        <li><strong>19:00</strong> Dinner and evening medicines.</li>
+        <li><strong>20:00</strong> Handover to family or the night attendant: food, fluids, toilet, mood, anything unusual.</li>
+      </ol>
+      <p>A written handover note at each change of shift is the single best habit for safe 12-hour care.</p>
+
+      <h2>When 12 hours is enough</h2>
+      <ul>
+        <li>Your parent sleeps through the night or can call for help.</li>
+        <li>A family member is home and able to help for the other 12 hours.</li>
+        <li>There are no medical tasks needed at night, such as suction or tube feeds.</li>
+      </ul>
+
+      <h2>When you need 24-hour care instead</h2>
+      <ul>
+        <li>Your parent cannot turn or get to the toilet without help.</li>
+        <li>Dementia causes night wandering, confusion or falls.</li>
+        <li>They have just come home after ICU, a stroke or major surgery.</li>
+        <li>The family carer is no longer sleeping or coping.</li>
+      </ul>
+      <p>Some families use two 12-hour attendants (day and night) instead of one live-in attendant, so each person is fresh. This costs more but gives better night-time alertness. Compare both in our <a href="/blog/12-hour-vs-24-hour-home-nursing-bangalore">12-hour vs 24-hour guide</a>.</p>
+
+      <h2>Cost of 12-hour home care in Bangalore</h2>
+      <table>
+        <thead><tr><th>Care</th><th>Typical monthly cost</th></tr></thead>
+        <tbody>
+          <tr><td>12-hour caretaker (day or night)</td><td>₹20,000 – ₹35,000</td></tr>
+          <tr><td>8–10 hour caretaker</td><td>₹15,000 – ₹25,000</td></tr>
+          <tr><td>24-hour live-in caretaker</td><td>₹30,000 – ₹60,000</td></tr>
+          <tr><td>12-hour nurse for medical procedures</td><td>Higher; quoted after assessment</td></tr>
+        </tbody>
+      </table>
+      <p>Plan for the attendant's tea or a meal during a 12-hour duty, and for supplies such as diapers and gloves. See all charges on our <a href="/caretaker-at-home-bangalore">caretaker at home</a> and <a href="/home-nursing-services-bangalore">home nursing</a> pages.</p>
+
+      <h2>Before the first shift</h2>
+      <ul>
+        <li>Write the medicine chart with times and doses.</li>
+        <li>Keep doctor, hospital and family emergency numbers by the bed.</li>
+        <li>Show the attendant the bathroom, kitchen, supplies and where to rest.</li>
+        <li>Agree shift timings, food, phone use and how to reach the family.</li>
+      </ul>
+      <p>To book a 12-hour day or night caretaker anywhere in Bangalore, call <a href="tel:+917760506666">77605 06666</a>.</p>
+    `,
+    faq: [
+      { question: 'What are 12-hour duty timings in home care?', answer: 'Usually 8 am to 8 pm for a day shift and 8 pm to 8 am for a night shift. Timings can be adjusted to your family routine.' },
+      { question: 'How much is 12-hour home care in Bangalore?', answer: 'At Bangalore Care Takers, a 12-hour caretaker typically costs ₹20,000–₹35,000 a month depending on the care needed. Nursing procedures cost more.' },
+      { question: 'Does a night-shift caretaker sleep?', answer: 'A night-shift caretaker is there to stay alert for toilet help, turning and safety. Agree expectations clearly; if your parent needs very little at night, discuss whether a live-in arrangement suits better.' },
+      { question: 'Is 12-hour care enough for a bedridden patient?', answer: 'Only if a family member can manage the other 12 hours, including turning and toileting. Otherwise 24-hour care or two 12-hour shifts is safer.' }
+    ]
+  },
+  {
     id: 'how-to-choose-old-age-home-bangalore',
     slug: 'how-to-choose-old-age-home-bangalore',
     title: 'How to Choose the Best Old Age Home in Bangalore: 2026 Complete Guide',

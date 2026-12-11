@@ -46,3 +46,4 @@ a:focus-visible, button:focus-visible {
 .prose table { display: block; width: 100%; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 0 0 1.25rem; font-size: .95rem; }
 .prose th, .prose td { border: 1px solid #e2e8f0; padding: .6rem .75rem; text-align: left; vertical-align: top; }
 .prose thead th { background: #f0fdfa; color: #0f172a; font-weight: 700; }
+.prose a { color: #0f766e; text-decoration: underline; font-weight: 600; }
