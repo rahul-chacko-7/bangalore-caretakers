@@ -1,5 +1,6 @@
 import { Phone, Brain, ShieldCheck, Heart, UserCheck, CheckCircle } from 'lucide-react';
 import SEO from '../components/SEO';
+import RelatedLinks from '../components/RelatedLinks';
 import TrustBadges from '../components/TrustBadges';
 import FAQSection from '../components/FAQSection';
 import Sources from '../components/Sources';
@@ -151,6 +152,7 @@ export default function DementiaCarePage({ onOpenInquiry }) {
       </section>
 
       <ServiceDetails service="dementia" />
+      <RelatedLinks links={[["/parkinsons-care-bangalore", "Parkinson's care"], ['/blog/dementia-home-care-guide-bangalore', 'Dementia home care guide'], ['/old-age-homes-bangalore', 'Old age home with medical facilities'], ['/caretaker-at-home-bangalore', 'Caretaker at home']]} />
       <FAQSection faqs={dementiaFaqs} title="Dementia & Alzheimer's Care - FAQ" />
       <Sources items={HEALTH_SOURCES.dementia} />
     </>

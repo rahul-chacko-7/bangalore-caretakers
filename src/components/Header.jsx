@@ -28,6 +28,8 @@ export default function Header({ onOpenInquiry }) {
     { name: 'Palliative & Cancer Care', path: '/palliative-cancer-care-bangalore', desc: 'Pain Management & Comfort Care' },
     { name: 'Assisted Living & Senior Living', path: '/assisted-living-senior-care-bangalore', desc: 'Retirement Homes in Bangalore' },
     { name: 'Post-Surgery & Stroke Rehab', path: '/post-surgery-rehabilitation-care', desc: 'Paralysis & Bedridden Recovery' },
+    { name: 'Caretaker at Home', path: '/caretaker-at-home-bangalore', desc: '8, 12 & 24-Hour Shifts' },
+    { name: "Parkinson's Care", path: '/parkinsons-care-bangalore', desc: 'Care Home & Home Nursing' },
     { name: 'Tracheostomy & Tube Nursing', path: '/specialized-nursing-care', desc: 'Catheter, Feeding Tube & Wound Care' },
     { name: 'Home for Disabled', path: '/residential-care-physical-disabilities-bangalore', desc: 'Physically & Mentally Challenged' },
   ];

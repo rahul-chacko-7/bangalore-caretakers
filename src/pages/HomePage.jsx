@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Phone, ShieldCheck, Heart, Stethoscope, Star, CheckCircle, ArrowRight, UserCheck, Activity, Award, Building, BookOpen, Calendar, Clock, ChevronRight } from 'lucide-react';
 import SEO from '../components/SEO';
+import RelatedLinks from '../components/RelatedLinks';
 import TrustBadges from '../components/TrustBadges';
 import FAQSection from '../components/FAQSection';
 import GoogleReviews from '../components/GoogleReviews';
@@ -485,6 +486,7 @@ export default function HomePage({ onOpenInquiry }) {
 
       {/* FAQ Section */}
       <GoogleReviews />
+      <RelatedLinks links={[['/best-old-age-home-services-in-bangalore', 'How to compare old age homes'], ['/caretaker-at-home-bangalore', 'Caretaker at home'], ["/parkinsons-care-bangalore", "Parkinson's care"], ['/diabetic-care-bangalore', 'Diabetic care'], ['/stroke-paralysis-care-bangalore', 'Stroke & paralysis care'], ['/blog', 'Care guides & blog']]} />
       <FAQSection faqs={homeFaqs} title="Old Age Homes in Bangalore - Frequently Asked Questions" />
     </>
   );
