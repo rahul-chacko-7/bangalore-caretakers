@@ -1745,12 +1745,12 @@
     },
     {
       "source": "/our-services",
-      "destination": "/old-age-homes-bangalore",
+      "destination": "/services",
       "permanent": true
     },
     {
       "source": "/our-services/",
-      "destination": "/old-age-homes-bangalore",
+      "destination": "/services",
       "permanent": true
     },
     {
@@ -2054,13 +2054,8 @@
       "permanent": true
     },
     {
-      "source": "/services",
-      "destination": "/old-age-homes-bangalore",
-      "permanent": true
-    },
-    {
       "source": "/services/",
-      "destination": "/old-age-homes-bangalore",
+      "destination": "/services",
       "permanent": true
     },
     {

@@ -410,7 +410,7 @@ export const BLOG_POSTS = [
       <p>Difficulty swallowing (dysphagia) requires posture adjustment during meals (chin-tuck position) and feeding thickened liquids to prevent aspiration pneumonia.</p>
 
       <h2>Hire Parkinson’s Specialized Caretakers in Bangalore</h2>
-      <p>Discover how our <a href="/caretaker-services" class="text-teal-600 underline font-semibold">Dedicated Caretaker Services</a> provide 24/7 dignified support for Parkinson’s seniors.</p>
+      <p>Discover how our <a href="/parkinsons-care-bangalore" class="text-teal-600 underline font-semibold">Parkinson’s care in Bangalore</a> and dedicated caretakers provide 24/7 dignified support for Parkinson’s seniors.</p>
     `,
     faq: [
       {

@@ -9,6 +9,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { BLOG_POSTS } from '../src/data/blogData.js';
 import { COVERAGE_PAGES } from '../src/data/coveragePages.js';
 import { BUSINESS_SCHEMA, SITE_URL, SITE_NAME } from '../src/data/site.js';
+import { pageLabel } from '../src/data/siteStructure.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
@@ -55,6 +56,14 @@ function headTags(head) {
     head.breadcrumbText ? `<script id="breadcrumb-schema" type="application/ld+json">${head.breadcrumbText}</script>` : ''
   ];
   return tags.filter(Boolean).join('\n    ');
+}
+
+// Every page must have a place in the site structure (a service category, an
+// area, a guide topic or a company page), so new pages can't become orphans.
+const unplaced = routes.filter(route => route !== '/' && !pageLabel(route));
+if (unplaced.length) {
+  console.error(`Add these routes to src/data/siteStructure.js:\n- ${unplaced.join('\n- ')}`);
+  process.exit(1);
 }
 
 const outputFor = route => route === '/' ? path.join(dist, 'index.html') : route === '/404' ? path.join(dist, '404.html') : path.join(dist, route.slice(1), 'index.html');

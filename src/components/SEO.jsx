@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom';
 import { SITE_URL, SITE_TITLE, SITE_DESCRIPTION, SOCIAL_IMAGE, SITE_NAME } from '../data/site';
 import { HeadContext } from './HeadContext';
 import { trackPageView } from '../analytics';
+import { breadcrumbParents, pageLabel } from '../data/siteStructure';
 
 export default function SEO({ title = SITE_TITLE, description = SITE_DESCRIPTION, keywords, canonicalPath, schemaData, image = SOCIAL_IMAGE, noindex = false }) {
   const { pathname } = useLocation();
@@ -10,14 +11,11 @@ export default function SEO({ title = SITE_TITLE, description = SITE_DESCRIPTION
   const keywordText = keywords?.join(', ') || '';
   const schemaText = schemaData ? JSON.stringify(schemaData).replace(/</g, '\\u003c') : '';
   const canonical = new URL(canonicalPath ?? pathname, SITE_URL).href;
-  const crumbName = title.split('|')[0].trim();
+  const crumbName = pageLabel(pathname) || title.split('|')[0].trim();
+  const trail = [...breadcrumbParents(pathname).map(crumb => ({ name: crumb.name, item: new URL(crumb.path, SITE_URL).href })), { name: crumbName, item: canonical }];
   const breadcrumbText = pathname !== '/' && !noindex ? JSON.stringify({
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
-      ...(pathname.startsWith('/blog/') ? [{ '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_URL}/blog` }] : []),
-      { '@type': 'ListItem', position: pathname.startsWith('/blog/') ? 3 : 2, name: crumbName, item: canonical },
-    ],
+    itemListElement: trail.map((crumb, index) => ({ '@type': 'ListItem', position: index + 1, ...crumb })),
   }).replace(/</g, '\\u003c') : '';
   const robots = noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large';
 

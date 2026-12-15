@@ -11,6 +11,8 @@ import NotFoundPage from './pages/NotFoundPage';
 import PolicyPage from './pages/PolicyPage';
 import CoveragePage from './pages/CoveragePage';
 import AboutPage from './pages/AboutPage';
+import Breadcrumbs from './components/Breadcrumbs';
+import CategoryLinks from './components/CategoryLinks';
 
 const OldAgeHomesPage = lazy(() => import('./pages/OldAgeHomesPage'));
 const HomeNursingPage = lazy(() => import('./pages/HomeNursingPage'));
@@ -26,6 +28,7 @@ const NeighborhoodCarePage = lazy(() => import('./pages/NeighborhoodCarePage'));
 const BlogListPage = lazy(() => import('./pages/BlogListPage'));
 const BlogPostPage = lazy(() => import('./pages/BlogPostPage'));
 const CaregiverTrainingPage = lazy(() => import('./pages/CaregiverTrainingPage'));
+const ServicesPage = lazy(() => import('./pages/ServicesPage'));
 
 export default function App() {
   const [inquiryOpen, setInquiryOpen] = useState(false);
@@ -46,6 +49,7 @@ export default function App() {
         <Header onOpenInquiry={handleOpenInquiry} />
 
         {/* Dynamic Route Viewports with Code Splitting */}
+        <Breadcrumbs />
         <main id="main-content" className="flex-grow" tabIndex={-1}>
           <Suspense fallback={
             <div className="min-h-[50vh] flex items-center justify-center p-8">
@@ -56,6 +60,7 @@ export default function App() {
           }>
             <Routes>
               <Route path="/" element={<HomePage onOpenInquiry={handleOpenInquiry} />} />
+              <Route path="/services" element={<ServicesPage />} />
               <Route path="/old-age-homes-bangalore" element={<OldAgeHomesPage onOpenInquiry={() => handleOpenInquiry('Old Age Home Bangalore')} />} />
               <Route path="/home-nursing-services-bangalore" element={<HomeNursingPage onOpenInquiry={() => handleOpenInquiry('Home Nursing Services')} />} />
               <Route path="/dementia-alzheimers-care-bangalore" element={<DementiaCarePage onOpenInquiry={() => handleOpenInquiry('Dementia Care')} />} />
@@ -100,6 +105,7 @@ export default function App() {
               <Route path="/care-guides/:slug" element={<CoveragePage />} />
               <Route path="*" element={<NotFoundPage />} />
             </Routes>
+            <CategoryLinks />
           </Suspense>
         </main>
 

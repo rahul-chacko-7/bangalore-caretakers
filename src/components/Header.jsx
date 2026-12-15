@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Phone, Menu, X, ShieldCheck, Clock, MapPin, ChevronDown, MessageSquare, Star, HeartHandshake, Sparkles, Search } from 'lucide-react';
 import { GENERAL_INFO } from '../data/keywordsData';
+import { SERVICE_CATEGORIES, LOCATIONS, SERVICES_HUB } from '../data/siteStructure';
 
 export default function Header({ onOpenInquiry }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -21,30 +22,13 @@ export default function Header({ onOpenInquiry }) {
     { name: 'Home Nursing', path: '/home-nursing-services-bangalore' }
   ];
 
-  const serviceCategories = [
-    { name: 'Old Age Home in Bangalore', path: '/old-age-homes-bangalore', desc: '24/7 Medical Care & Nursing Rooms' },
-    { name: 'Home Nursing Services (Male/Female)', path: '/home-nursing-services-bangalore', desc: '12h & 24h Live-in Home Caretakers' },
-    { name: "Dementia & Alzheimer's Care", path: '/dementia-alzheimers-care-bangalore', desc: 'Memory Care Facilities & Attendants' },
-    { name: 'Palliative & Cancer Care', path: '/palliative-cancer-care-bangalore', desc: 'Pain Management & Comfort Care' },
-    { name: 'Assisted Living & Senior Living', path: '/assisted-living-senior-care-bangalore', desc: 'Retirement Homes in Bangalore' },
-    { name: 'Post-Surgery & Stroke Rehab', path: '/post-surgery-rehabilitation-care', desc: 'Paralysis & Bedridden Recovery' },
-    { name: 'Caretaker at Home', path: '/caretaker-at-home-bangalore', desc: '8, 12 & 24-Hour Shifts' },
-    { name: "Parkinson's Care", path: '/parkinsons-care-bangalore', desc: 'Care Home & Home Nursing' },
-    { name: 'Tracheostomy & Tube Nursing', path: '/specialized-nursing-care', desc: 'Catheter, Feeding Tube & Wound Care' },
-    { name: 'Home for Disabled', path: '/residential-care-physical-disabilities-bangalore', desc: 'Physically & Mentally Challenged' },
-  ];
+  const locationLinks = LOCATIONS.pages.map(page => ({ name: page.name, path: page.path }));
 
-  const locationLinks = [
-    { name: 'Indiranagar Senior Care', path: '/elderly-care-indiranagar' },
-    { name: 'Jayanagar Home Nursing', path: '/elderly-care-jayanagar' },
-    { name: 'Whitefield Home Nursing', path: '/elderly-care-whitefield' },
-    { name: 'Electronic City Caretakers', path: '/elderly-care-electronic-city' },
-    { name: 'Yelahanka Home Care', path: '/elderly-care-yelahanka' },
-  ];
-
-  const filteredServices = mobileSearch.trim()
-    ? serviceCategories.filter(s => s.name.toLowerCase().includes(mobileSearch.toLowerCase()) || s.desc.toLowerCase().includes(mobileSearch.toLowerCase()))
-    : serviceCategories;
+  const query = mobileSearch.trim().toLowerCase();
+  const filteredCategories = SERVICE_CATEGORIES
+    .map(category => ({ ...category, pages: query ? category.pages.filter(page => `${page.name} ${page.desc}`.toLowerCase().includes(query)) : category.pages }))
+    .filter(category => category.pages.length > 0);
+  const filteredServiceCount = filteredCategories.reduce((total, category) => total + category.pages.length, 0);
 
   const filteredLocations = mobileSearch.trim()
     ? locationLinks.filter(l => l.name.toLowerCase().includes(mobileSearch.toLowerCase()))
@@ -135,42 +119,55 @@ export default function Header({ onOpenInquiry }) {
               onMouseEnter={() => setServicesDropdown(true)}
               onMouseLeave={() => setServicesDropdown(false)}
             >
-              <button 
-                type="button"
-                onClick={() => {
-                  setServicesDropdown(!servicesDropdown);
-                  setLocationsDropdown(false);
-                }}
-                className={`px-2 2xl:px-2.5 py-1.5 rounded-xl text-slate-700 hover:text-teal-700 hover:bg-slate-100/70 inline-flex items-center gap-1 font-bold whitespace-nowrap transition-colors cursor-pointer ${
-                  servicesDropdown ? 'bg-slate-100 text-teal-800' : ''
-                }`}
-                aria-expanded={servicesDropdown}
-              >
-                <span>All Care Services</span>
-                <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${servicesDropdown ? 'rotate-180 text-teal-600' : 'text-slate-400'}`} />
-              </button>
+              <div className={`inline-flex items-center rounded-xl ${servicesDropdown ? 'bg-slate-100' : ''}`}>
+                <Link
+                  to={SERVICES_HUB.path}
+                  className={`pl-2 2xl:pl-2.5 py-1.5 rounded-l-xl font-bold whitespace-nowrap transition-colors ${location.pathname === SERVICES_HUB.path ? 'text-teal-800' : 'text-slate-700 hover:text-teal-700'}`}
+                >
+                  Services
+                </Link>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setServicesDropdown(!servicesDropdown);
+                    setLocationsDropdown(false);
+                  }}
+                  className="pr-2 2xl:pr-2.5 pl-1 py-1.5 rounded-r-xl text-slate-700 hover:text-teal-700 cursor-pointer"
+                  aria-expanded={servicesDropdown}
+                  aria-label="Show services menu"
+                >
+                  <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${servicesDropdown ? 'rotate-180 text-teal-600' : 'text-slate-400'}`} />
+                </button>
+              </div>
 
               {servicesDropdown && (
-                <div className="absolute top-full left-0 pt-1 z-50 w-96 animate-fadeIn">
-                  <div className="bg-white rounded-2xl border border-slate-200/90 shadow-2xl p-3 grid grid-cols-1 gap-1">
-                    <div className="text-[10px] font-black uppercase tracking-wider text-teal-700 px-3 py-1.5 bg-teal-50/80 rounded-lg mb-1 flex items-center justify-between">
-                      <span>Medical & Senior Services</span>
-                      <span className="text-[9px] font-bold text-slate-500">Bangalore Wide</span>
-                    </div>
-                    {serviceCategories.map((s, idx) => (
-                      <Link
-                        key={idx}
-                        to={s.path}
-                        onClick={() => setServicesDropdown(false)}
-                        className="p-2.5 rounded-xl hover:bg-teal-50/80 transition-colors group block"
-                      >
-                        <div className="font-bold text-slate-900 text-xs group-hover:text-teal-700 flex items-center justify-between">
-                          <span>{s.name}</span>
-                          <span className="text-teal-600 opacity-0 group-hover:opacity-100 transition-opacity">→</span>
-                        </div>
-                        <div className="text-[11px] text-slate-500 mt-0.5">{s.desc}</div>
-                      </Link>
+                <div className="absolute top-full left-1/2 -translate-x-1/2 pt-1 z-50 w-[720px] animate-fadeIn">
+                  <div className="bg-white rounded-2xl border border-slate-200/90 shadow-2xl p-4 grid grid-cols-2 gap-x-6 gap-y-4">
+                    {SERVICE_CATEGORIES.map(category => (
+                      <div key={category.id}>
+                        <div className="text-[10px] font-black uppercase tracking-wider text-teal-700 px-2 pb-1 border-b border-slate-100 mb-1">{category.name}</div>
+                        <ul>
+                          {category.pages.map(page => (
+                            <li key={page.path}>
+                              <Link
+                                to={page.path}
+                                onClick={() => setServicesDropdown(false)}
+                                className="block px-2 py-1.5 rounded-lg text-xs font-bold text-slate-800 hover:bg-teal-50 hover:text-teal-700"
+                              >
+                                {page.name}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
                     ))}
+                    <Link
+                      to={SERVICES_HUB.path}
+                      onClick={() => setServicesDropdown(false)}
+                      className="col-span-2 text-center text-xs font-extrabold text-teal-700 bg-teal-50 rounded-lg py-2 hover:bg-teal-100"
+                    >
+                      View all services →
+                    </Link>
                   </div>
                 </div>
               )}
@@ -373,13 +370,13 @@ export default function Header({ onOpenInquiry }) {
               </div>
             </div>
 
-            {/* 2. All 8 Medical & Senior Services (Collapsible Accordion) */}
+            {/* 2. Services, grouped by category (Collapsible Accordion) */}
             <div className="pt-3 space-y-1">
               <button
                 onClick={() => setMobileServicesExpanded(!mobileServicesExpanded)}
                 className="w-full text-[11px] font-black uppercase tracking-wider text-teal-700 px-2 pb-1 flex items-center justify-between cursor-pointer hover:text-teal-900"
               >
-                <span>Medical & Senior Services ({filteredServices.length})</span>
+                <span>Care Services ({filteredServiceCount})</span>
                 <span className="text-teal-600 text-xs font-bold flex items-center gap-1">
                   {mobileServicesExpanded ? 'Hide' : 'Expand'}
                   <ChevronDown className={`w-3.5 h-3.5 transition-transform ${mobileServicesExpanded ? 'rotate-180' : ''}`} />
@@ -387,25 +384,36 @@ export default function Header({ onOpenInquiry }) {
               </button>
 
               {mobileServicesExpanded && (
-                <div className="grid grid-cols-1 gap-1">
-                  {filteredServices.length > 0 ? (
-                    filteredServices.map((s, idx) => (
-                      <Link
-                        key={idx}
-                        to={s.path}
-                        onClick={() => setMobileMenuOpen(false)}
-                        className="p-2.5 rounded-xl hover:bg-teal-50/80 transition-colors block border border-slate-100 hover:border-teal-200"
-                      >
-                        <div className="font-bold text-slate-900 text-xs flex items-center justify-between">
-                          <span className="text-teal-900">{s.name}</span>
-                          <span className="text-teal-600 text-xs">→</span>
+                <div className="space-y-3">
+                  {filteredCategories.length > 0 ? (
+                    filteredCategories.map(category => (
+                      <div key={category.id}>
+                        <div className="text-[10px] font-black uppercase tracking-wider text-slate-500 px-2 pb-1">{category.name}</div>
+                        <div className="grid grid-cols-1 gap-1">
+                          {category.pages.map(page => (
+                            <Link
+                              key={page.path}
+                              to={page.path}
+                              onClick={() => setMobileMenuOpen(false)}
+                              className="px-3 py-2 rounded-xl text-xs font-bold text-teal-900 border border-slate-100 hover:bg-teal-50/80 hover:border-teal-200 flex items-center justify-between"
+                            >
+                              <span>{page.name}</span>
+                              <span className="text-teal-600">→</span>
+                            </Link>
+                          ))}
                         </div>
-                        <div className="text-[11px] text-slate-500 mt-0.5">{s.desc}</div>
-                      </Link>
+                      </div>
                     ))
                   ) : (
                     <div className="text-xs text-slate-400 p-2 text-center">No services matching "{mobileSearch}"</div>
                   )}
+                  <Link
+                    to={SERVICES_HUB.path}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="block text-center text-xs font-extrabold text-teal-700 bg-teal-50 rounded-xl py-2"
+                  >
+                    View all services →
+                  </Link>
                 </div>
               )}
             </div>

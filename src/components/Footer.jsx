@@ -1,6 +1,24 @@
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin, Heart, Shield, ChevronRight } from 'lucide-react';
 import { GENERAL_INFO } from '../data/keywordsData';
+import { SERVICE_CATEGORIES, LOCATIONS, COMPANY_PAGES, SERVICES_HUB, GUIDES_HUB } from '../data/siteStructure';
+
+function FooterColumn({ title, links }) {
+  return (
+    <div>
+      <h3 className="text-white font-bold text-sm mb-3 border-l-4 border-teal-500 pl-3">{title}</h3>
+      <ul className="space-y-1.5 text-sm">
+        {links.map(link => (
+          <li key={link.path}>
+            <Link to={link.path} className="hover:text-amber-400 transition-colors flex items-center gap-1.5">
+              <ChevronRight className="w-4 h-4 text-teal-400 shrink-0" aria-hidden="true" /> {link.name}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
 
 export default function Footer({ onOpenInquiry }) {
   return (
@@ -36,104 +54,23 @@ export default function Footer({ onOpenInquiry }) {
             </div>
           </div>
 
-          {/* Col 2: Top Care Services */}
-          <div>
-            <h3 className="text-white font-bold text-base mb-4 border-l-4 border-teal-500 pl-3">
-              Top Medical Care Services
-            </h3>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <Link to="/old-age-homes-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5">
-                  <ChevronRight className="w-4 h-4 text-teal-400" /> Best Old Age Homes in Bangalore
-                </Link>
-              </li>
-              <li>
-                <Link to="/home-nursing-services-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5">
-                  <ChevronRight className="w-4 h-4 text-teal-400" /> 24/7 Home Nursing & Caretakers
-                </Link>
-              </li>
-              <li>
-                <Link to="/dementia-alzheimers-care-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5">
-                  <ChevronRight className="w-4 h-4 text-teal-400" /> Dementia & Alzheimer's Care Homes
-                </Link>
-              </li>
-              <li>
-                <Link to="/palliative-cancer-care-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5">
-                  <ChevronRight className="w-4 h-4 text-teal-400" /> Palliative & Cancer Care at Home
-                </Link>
-              </li>
-              <li>
-                <Link to="/assisted-living-senior-care-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5">
-                  <ChevronRight className="w-4 h-4 text-teal-400" /> Assisted Living & Senior Living
-                </Link>
-              </li>
-              <li>
-                <Link to="/post-surgery-rehabilitation-care" className="hover:text-amber-400 transition-colors flex items-center gap-1.5">
-                  <ChevronRight className="w-4 h-4 text-teal-400" /> Post-Surgery & Stroke Rehab Care
-                </Link>
-              </li>
-              <li>
-                <Link to="/blog" className="hover:text-amber-400 transition-colors flex items-center gap-1.5 font-bold text-amber-300">
-                  <ChevronRight className="w-4 h-4 text-amber-400" /> Senior Care Guides & Blog
-                </Link>
-              </li>
-              <li><Link to="/care-guides/home-nurses-male-female-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Male & Female Home Nurses</Link></li>
-              <li><Link to="/caretaker-at-home-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Caretaker at Home</Link></li>
-              <li><Link to="/parkinsons-care-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Parkinson's Care</Link></li>
-              <li><Link to="/diabetic-care-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Diabetic Care</Link></li>
-              <li><Link to="/best-old-age-home-services-in-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Compare Old Age Homes</Link></li>
-              <li><Link to="/stroke-paralysis-care-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Stroke & Paralysis Care</Link></li>
-              <li><Link to="/elderly-care-in-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Elder Care Services</Link></li>
-              <li><Link to="/home-for-24-hour-nursing-care-in-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> 24-Hour Nursing Home</Link></li>
-              <li><Link to="/bedridden-patient-care-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Bedridden Patient Care</Link></li>
-              <li><Link to="/residential-care-intellectual-disabilities-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Home for Mentally Challenged</Link></li>
-              <li><Link to="/rehabilitation-centre-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Psychiatric Rehabilitation</Link></li>
-              <li><Link to="/care-guides/affordable-free-old-age-homes-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5"><ChevronRight className="w-4 h-4 text-teal-400" /> Affordable & Free Care Guide</Link></li>
-            </ul>
-          </div>
-
-          {/* Col 3: Geo-Targeted Area Coverage */}
-          <div>
-            <h3 className="text-white font-bold text-base mb-4 border-l-4 border-amber-500 pl-3">
-              Bangalore Localities Covered
-            </h3>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <Link to="/elderly-care-indiranagar" className="hover:text-amber-400 transition-colors flex items-center gap-1.5">
-                  <ChevronRight className="w-4 h-4 text-amber-400" /> Indiranagar Elderly Care
-                </Link>
-              </li>
-              <li>
-                <Link to="/elderly-care-jayanagar" className="hover:text-amber-400 transition-colors flex items-center gap-1.5">
-                  <ChevronRight className="w-4 h-4 text-amber-400" /> Jayanagar Senior & Nursing Care
-                </Link>
-              </li>
-              <li>
-                <Link to="/elderly-care-whitefield" className="hover:text-amber-400 transition-colors flex items-center gap-1.5">
-                  <ChevronRight className="w-4 h-4 text-amber-400" /> Whitefield Old Age Homes
-                </Link>
-              </li>
-              <li>
-                <Link to="/elderly-care-electronic-city" className="hover:text-amber-400 transition-colors flex items-center gap-1.5">
-                  <ChevronRight className="w-4 h-4 text-amber-400" /> Electronic City Home Nursing
-                </Link>
-              </li>
-              <li>
-                <Link to="/elderly-care-yelahanka" className="hover:text-amber-400 transition-colors flex items-center gap-1.5">
-                  <ChevronRight className="w-4 h-4 text-amber-400" /> Yelahanka Home Care
-                </Link>
-              </li>
-              <li>
-                <Link to="/caretaker-nursing-jobs-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5">
-                  <ChevronRight className="w-4 h-4 text-amber-400" /> Caretaker & Nursing Jobs
-                </Link>
-              </li>
-              <li>
-                <Link to="/care-giver-training-center-in-bangalore" className="hover:text-amber-400 transition-colors flex items-center gap-1.5">
-                  <ChevronRight className="w-4 h-4 text-amber-400" /> Caregiver Training
-                </Link>
-              </li>
-            </ul>
+          {/* Cols 2-3: services by category, areas, guides and company pages (src/data/siteStructure.js) */}
+          <div className="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-8">
+            {SERVICE_CATEGORIES.map(category => (
+              <FooterColumn key={category.id} title={category.name} links={category.pages} />
+            ))}
+            <FooterColumn
+              title={LOCATIONS.name}
+              links={LOCATIONS.pages.map(page => ({ path: page.path, name: `Elderly care in ${page.name}` }))}
+            />
+            <FooterColumn
+              title="Guides & company"
+              links={[
+                { path: SERVICES_HUB.path, name: 'All services' },
+                { path: GUIDES_HUB.path, name: 'Senior care guides' },
+                ...COMPANY_PAGES.filter(page => !['/privacy-policy', '/terms-of-service'].includes(page.path)),
+              ]}
+            />
           </div>
 
           {/* Col 4: Contact & Hotline */}
@@ -172,10 +109,8 @@ export default function Footer({ onOpenInquiry }) {
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
           <p>© {new Date().getFullYear()} Bangalore Care Takers. All Rights Reserved. Care information and availability: contact our team.</p>
           <div className="flex items-center gap-4">
-            <Link to="/about-bangalore-caretakers" className="hover:text-slate-400">About & Trust</Link>
             <Link to="/privacy-policy" className="hover:text-slate-400">Privacy Policy</Link>
             <Link to="/terms-of-service" className="hover:text-slate-400">Terms of Service</Link>
-            <Link to="/caretaker-nursing-jobs-bangalore" className="hover:text-slate-400">Careers</Link>
           </div>
         </div>
 
