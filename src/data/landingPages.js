@@ -7,7 +7,8 @@
 const DISABILITY_RELATED = [
   { to: '/residential-care-physical-disabilities-bangalore', label: 'Home for physically disabled adults' },
   { to: '/residential-care-intellectual-disabilities-bangalore', label: 'Home for mentally challenged adults' },
-  { to: '/rehabilitation-centre-bangalore', label: 'Psychiatric rehabilitation centre' }
+  { to: '/rehabilitation-centre-bangalore', label: 'Psychiatric rehabilitation centre' },
+  { to: '/blog/residential-care-physical-intellectual-disabilities-bangalore', label: 'Guide: planning residential care for disabilities' }
 ];
 const PROCEDURE_RELATED = [
   { to: '/tracheostomy-care-in-bangalore', label: 'Tracheostomy care' },
@@ -17,7 +18,8 @@ const PROCEDURE_RELATED = [
   { to: '/wound-care-in-bangalore', label: 'Wound care and dressing' },
   { to: '/oxygen-supportive-care-bangalore', label: 'Oxygen supportive care' },
   { to: '/bedridden-patient-care-bangalore', label: 'Bedridden patient care' },
-  { to: '/home-nursing-services-bangalore', label: 'Home nursing services' }
+  { to: '/home-nursing-services-bangalore', label: 'Home nursing services' },
+  { to: '/blog/icu-setup-at-home-bangalore-cost-guide', label: 'Guide: ICU setup at home' }
 ];
 const withoutSelf = (links, slug) => links.filter(link => link.to !== `/${slug}`);
 

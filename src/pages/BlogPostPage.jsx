@@ -3,6 +3,17 @@ import SEO from '../components/SEO';
 import NotFoundPage from './NotFoundPage';
 import { BLOG_POSTS, imageAlt } from '../data/blogData';
 import { GENERAL_INFO } from '../data/keywordsData';
+import { COVERAGE_PAGES } from '../data/coveragePages';
+
+// Three related reads per post: posts sharing the most keyword words first,
+// so every guide is linked from several others.
+const WORDS = (p) => new Set(p.keywords.join(' ').toLowerCase().split(/\W+/).filter((w) => w.length > 3 && !['bangalore', 'care', 'home', 'elderly'].includes(w)));
+function relatedPosts(post) {
+  const mine = WORDS(post);
+  return BLOG_POSTS.filter((p) => p.slug !== post.slug)
+    .map((p, i) => ({ p, score: [...WORDS(p)].filter((w) => mine.has(w)).length * 100 - i }))
+    .sort((a, b) => b.score - a.score).slice(0, 3).map((x) => x.p);
+}
 import { Calendar, Clock, User, ArrowLeft, PhoneCall, ShieldCheck, CheckCircle2 } from 'lucide-react';
 
 const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
@@ -134,6 +145,24 @@ export default function BlogPostPage({ onOpenInquiry }) {
             </a>
           </div>
         </div>
+        <section className="mt-12" aria-labelledby="related-reads-heading">
+          <h2 id="related-reads-heading" className="text-2xl font-extrabold text-slate-900 mb-4">Related guides</h2>
+          <ul className="grid gap-4 sm:grid-cols-3">
+            {relatedPosts(post).map((p) => (
+              <li key={p.slug} className="rounded-2xl border border-slate-200 bg-white p-5">
+                <Link to={`/blog/${p.slug}`} className="font-bold text-slate-900 hover:text-teal-700">{p.title}</Link>
+                <p className="mt-2 text-sm text-slate-600">{p.excerpt.slice(0, 110)}…</p>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-4 text-sm">
+            <Link to="/blog" className="font-bold text-teal-700 underline">All care guides</Link>
+            {' · '}
+            {Object.entries(COVERAGE_PAGES).map(([slug, g], i) => (
+              <span key={slug}>{i ? ' · ' : ''}<Link to={`/care-guides/${slug}`} className="font-bold text-teal-700 underline">{g.heading}</Link></span>
+            ))}
+          </p>
+        </section>
       </main>
     </div>
   );

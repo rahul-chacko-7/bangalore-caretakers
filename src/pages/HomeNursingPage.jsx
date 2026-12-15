@@ -224,7 +224,7 @@ export default function HomeNursingPage({ onOpenInquiry }) {
           ['24 hours (live-in)', 'Bedridden patients, dementia with night wandering, after ICU or major surgery', '₹30,000 – ₹60,000'],
         ]}
         note="Nursing procedures such as injections, IV, tracheostomy, catheter or feeding-tube care need a qualified nurse and cost more. The exact fee is given in a written care plan before care starts." />
-      <RelatedLinks links={[['/caretaker-at-home-bangalore', 'Caretaker at home'], ['/care-guides/home-nurses-male-female-bangalore', 'Male & female home nurses'], ['/blog/home-attendant-for-elderly-bangalore-cost-per-month', 'Home attendant cost per month'], ['/blog/12-hour-home-care-duty-bangalore', '12-hour duty home care'], ['/diabetic-care-bangalore', 'Diabetic care'], ['/stroke-paralysis-care-bangalore', 'Stroke & paralysis care']]} />
+      <RelatedLinks links={[['/caretaker-at-home-bangalore', 'Caretaker at home'], ['/care-guides/home-nurses-male-female-bangalore', 'Male & female home nurses'], ['/blog/home-attendant-for-elderly-bangalore-cost-per-month', 'Home attendant cost per month'], ['/blog/12-hour-home-care-duty-bangalore', '12-hour duty home care'], ['/diabetic-care-bangalore', 'Diabetic care'], ['/stroke-paralysis-care-bangalore', 'Stroke & paralysis care'], ['/specialized-nursing-care', 'Tracheostomy, catheter & tube nursing'], ['/palliative-cancer-care-bangalore', 'Palliative care at home']]} />
       <FAQSection faqs={nursingFaqs} title="Home Nursing Services Bangalore - FAQ" />
     </>
   );

@@ -486,7 +486,7 @@ export default function HomePage({ onOpenInquiry }) {
 
       {/* FAQ Section */}
       <GoogleReviews />
-      <RelatedLinks links={[['/best-old-age-home-services-in-bangalore', 'How to compare old age homes'], ['/caretaker-at-home-bangalore', 'Caretaker at home'], ["/parkinsons-care-bangalore", "Parkinson's care"], ['/diabetic-care-bangalore', 'Diabetic care'], ['/stroke-paralysis-care-bangalore', 'Stroke & paralysis care'], ['/blog', 'Care guides & blog']]} />
+      <RelatedLinks links={[['/best-old-age-home-services-in-bangalore', 'How to compare old age homes'], ['/caretaker-at-home-bangalore', 'Caretaker at home'], ["/parkinsons-care-bangalore", "Parkinson's care"], ['/diabetic-care-bangalore', 'Diabetic care'], ['/stroke-paralysis-care-bangalore', 'Stroke & paralysis care'], ['/blog', 'Care guides & blog'], ['/palliative-cancer-care-bangalore', 'Palliative & cancer care'], ['/specialized-nursing-care', 'Specialised nursing']]} />
       <FAQSection faqs={homeFaqs} title="Old Age Homes in Bangalore - Frequently Asked Questions" />
     </>
   );

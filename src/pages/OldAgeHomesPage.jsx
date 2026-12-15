@@ -215,7 +215,7 @@ export default function OldAgeHomesPage({ onOpenInquiry }) {
           ['Typical cost', 'Depends on room and care level; ask for a written quote', '₹15,000–₹60,000 a month for a caretaker, by hours'],
         ]}
         note="Caretaker charges are Bangalore Care Takers' typical monthly ranges for 8–10, 12 and 24-hour shifts. Care home fees are quoted after an assessment." />
-      <RelatedLinks links={[['/best-old-age-home-services-in-bangalore', 'How to compare old age homes'], ['/care-guides/affordable-free-old-age-homes-bangalore', 'Affordable and free old age homes'], ["/dementia-alzheimers-care-bangalore", "Dementia & Alzheimer's care"], ["/parkinsons-care-bangalore", "Parkinson's care"], ['/diabetic-care-bangalore', 'Diabetic care'], ['/assisted-living-senior-care-bangalore', 'Assisted living & retirement']]} />
+      <RelatedLinks links={[['/best-old-age-home-services-in-bangalore', 'How to compare old age homes'], ['/care-guides/affordable-free-old-age-homes-bangalore', 'Affordable and free old age homes'], ["/dementia-alzheimers-care-bangalore", "Dementia & Alzheimer's care"], ["/parkinsons-care-bangalore", "Parkinson's care"], ['/diabetic-care-bangalore', 'Diabetic care'], ['/assisted-living-senior-care-bangalore', 'Assisted living & retirement'], ['/palliative-cancer-care-bangalore', 'Palliative & cancer care']]} />
       <FAQSection faqs={oldAgeFaqs} title="Old Age Homes in Bangalore - Frequently Asked Questions" />
     </>
   );
