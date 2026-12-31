@@ -752,8 +752,144 @@ export const BLOG_POSTS = [
     keywords: ['stroke rehabilitation Bangalore', 'paralysis care Bangalore', 'bedridden patient care Bangalore', 'post surgery care at home Bangalore'],
     content: `<h2>Prepare after hospital discharge</h2><p>Keep the discharge summary, medicine list, swallowing and feeding instructions, mobility restrictions, therapy schedule, and emergency numbers together.</p><h2>Plan daily safety</h2><p>Discuss transfers, repositioning, pressure-injury prevention, continence, hygiene, nutrition, hydration, and fall prevention with the clinical team.</p><h2>Coordinate rehabilitation</h2><p>Ask how physiotherapy, occupational therapy, speech therapy, nursing handover, and family training will fit together. The plan should identify warning signs and escalation contacts.</p><p>Read the <a href="/post-surgery-rehabilitation-care" class="text-teal-600 underline font-semibold">post-surgery rehabilitation service page</a> or <a href="/stroke-paralysis-care-bangalore" class="text-teal-600 underline font-semibold">stroke and paralysis care guide</a>.</p>`,
     faq: [{ question: 'Does home nursing replace rehabilitation therapy?', answer: 'No. Nursing and rehabilitation have different roles. Ask the treating clinician which professionals are required and how their plans should coordinate.' }]
+  },
+  {
+    id: 'assisted-living-retirement-homes-bangalore',
+    slug: 'assisted-living-retirement-homes-bangalore',
+    title: 'Assisted Living and Retirement Homes in Bangalore: How to Choose',
+    excerpt: 'Retirement home, assisted living, old age home or nursing home? What each offers in Bangalore, who it suits, what to ask on a visit, and how to compare costs.',
+    category: 'Senior Living Guide',
+    date: 'December 31, 2026',
+    readTime: '8 min read',
+    author: 'Bangalore Care Takers care team',
+    image: '/assets/old-age-home-room.webp',
+    metaTitle: 'Assisted Living & Retirement Homes in Bangalore: Guide',
+    metaDescription: 'Compare retirement homes, assisted living, old age homes and nursing care in Bangalore: who each suits, what to ask on a visit, and how to compare costs.',
+    keywords: [
+      'assisted living in bangalore',
+      'assisted living bangalore',
+      'retirement homes in bangalore',
+      'retirement homes bangalore',
+      'senior living in bangalore',
+      'senior living retirement homes near me'
+    ],
+    content: `
+      <p><strong>Short answer:</strong> in Bangalore, a <strong>retirement home</strong> suits seniors who are independent and want company and safety; <strong>assisted living</strong> suits those who need daily help with bathing, dressing, meals or medicines; and an <strong>old age home with nursing care</strong> suits elders who need medical attention, such as bedridden care, dementia care or care after surgery. Choose by the level of help your parent needs today and is likely to need in the next year, not by the name on the gate.</p>
+
+      <h2>Retirement home, assisted living, old age home: the differences</h2>
+      <table>
+        <thead><tr><th>Type</th><th>Who it suits</th><th>Daily help</th><th>Nursing</th></tr></thead>
+        <tbody>
+          <tr><td>Retirement home / senior living</td><td>Independent seniors who want company, meals and security</td><td>Little or none</td><td>Usually on call, not on site</td></tr>
+          <tr><td>Assisted living</td><td>Seniors who need help with bathing, dressing, walking or medicines</td><td>Yes, through the day</td><td>Nurse on duty or on call</td></tr>
+          <tr><td>Old age home with nursing care</td><td>Elders with dementia, Parkinson's, stroke, or who are bedridden</td><td>Yes, round the clock</td><td>Trained nurses 24/7</td></tr>
+          <tr><td>Home nursing</td><td>Elders who want to stay in their own home</td><td>Caretaker or nurse in 8, 12 or 24-hour shifts</td><td>Depends on the shift booked</td></tr>
+        </tbody>
+      </table>
+      <p>Many families start with assisted living and later need more nursing. A home that offers both saves a second move, which is hard on elders, especially those with memory loss.</p>
+
+      <h2>Who assisted living suits</h2>
+      <ul>
+        <li>Your parent can walk with support but is no longer safe alone at night.</li>
+        <li>They forget medicines or take them twice.</li>
+        <li>Bathing and dressing take help, but they do not need nursing procedures.</li>
+        <li>They are lonely at home while the family is at work or abroad.</li>
+      </ul>
+      <p>If your parent needs a feeding tube, tracheostomy care, wound dressing or close watching because of dementia, look for an old age home with nursing care instead. Read our <a href="/assisted-living-senior-care-bangalore" class="text-teal-600 underline font-semibold">assisted living and senior care page</a> to see what daily support looks like at our Kothanur home.</p>
+
+      <h2>What to ask when you visit</h2>
+      <ul>
+        <li>How many staff are on duty at night, and is a nurse among them?</li>
+        <li>What happens if my parent's needs increase? Can they stay, or must they move?</li>
+        <li>Which hospital is used in an emergency, and how far is it?</li>
+        <li>What is included in the monthly fee, and what is billed extra (diapers, physiotherapy, doctor visits, special diets)?</li>
+        <li>Can we visit any time? Can our parent go out with family?</li>
+        <li>Is there a short trial or respite stay before a long-term commitment?</li>
+      </ul>
+      <p>Our <a href="/blog/old-age-home-facility-visit-checklist-bangalore" class="text-teal-600 underline font-semibold">facility visit checklist</a> has the full list to print and take with you.</p>
+
+      <h2>How to compare costs</h2>
+      <p>Retirement homes and assisted living in Bangalore are priced by room type (shared or single) and the amount of daily help. Nursing care, dementia care and bedridden care cost more because they need more trained staff. Ask each home for a written monthly breakdown so you compare the same things. Our <a href="/blog/cost-of-old-age-homes-in-bangalore-2026-price-guide" class="text-teal-600 underline font-semibold">2026 cost guide</a> shows typical ranges, deposits and inclusions.</p>
+
+      <h2>Assisted living at Bangalore Care Takers</h2>
+      <p>Bangalore Care Takers has run an elderly care home in Kothanur, North Bangalore, since 2016. Residents who need light help and residents who need full nursing care live under one roof, so a parent can stay as their needs change. We also offer short respite stays and <a href="/home-nursing-services-bangalore" class="text-teal-600 underline font-semibold">home nursing</a> for families who prefer care at home. See all options on our <a href="/old-age-homes-bangalore" class="text-teal-600 underline font-semibold">old age homes in Bangalore</a> page, or <a href="/contact-us" class="text-teal-600 underline font-semibold">book a visit</a>.</p>
+    `,
+    faq: [
+      { question: 'What is the difference between assisted living and an old age home in Bangalore?', answer: 'Assisted living gives daily help with bathing, dressing, meals and medicines to seniors who are mostly mobile. An old age home with nursing care adds trained nurses round the clock for elders with dementia, stroke, Parkinson\'s or who are bedridden.' },
+      { question: 'Is a retirement home the same as senior living?', answer: 'Mostly, yes. Both are for independent seniors who want company, meals and security, with little personal care. If your parent needs help every day, look at assisted living or an old age home with nursing care.' },
+      { question: 'Can my parent move from assisted living to nursing care in the same home?', answer: 'Ask each home before admission. At Bangalore Care Takers, residents who need light help and those who need full nursing care live in the same home, so a parent can stay as needs change.' }
+    ]
+  },
+  {
+    id: 'elder-care-services-bangalore-family-guide',
+    slug: 'elder-care-services-bangalore-family-guide',
+    title: 'Elder Care Services in Bangalore: A Family Guide to Every Option',
+    excerpt: 'Caretaker at home, home nurse, day care, assisted living, old age home or palliative care: how to match elder care services in Bangalore to your parent\'s needs.',
+    category: 'Elder Care Guide',
+    date: 'December 31, 2026',
+    readTime: '8 min read',
+    author: 'Bangalore Care Takers care team',
+    image: '/assets/senior-caretaker-bond.webp',
+    metaTitle: 'Elder Care Services in Bangalore: Family Guide (2026)',
+    metaDescription: 'A guide to elder care services in Bangalore: caretakers, home nurses, assisted living, old age homes, dementia and palliative care, and how to choose.',
+    keywords: [
+      'elder care in bangalore',
+      'elder care bangalore',
+      'elder care services in bangalore',
+      'elderly care services in bangalore',
+      'elder care services near me',
+      'home for aged in bangalore'
+    ],
+    content: `
+      <p><strong>Short answer:</strong> elder care services in Bangalore fall into three groups: <strong>care at home</strong> (a caretaker or a nurse in 8, 12 or 24-hour shifts), <strong>care in a home</strong> (assisted living or an old age home with nursing care), and <strong>specialist care</strong> (dementia, Parkinson's, stroke, palliative and post-surgery care). The right choice depends on how much help your parent needs, whether they need medical procedures, and who in the family can be there.</p>
+
+      <h2>Elder care options in Bangalore at a glance</h2>
+      <table>
+        <thead><tr><th>Service</th><th>What it covers</th><th>Best when</th></tr></thead>
+        <tbody>
+          <tr><td>Caretaker at home</td><td>Bathing, toileting, meals, walking, company</td><td>Parent is stable but should not be alone</td></tr>
+          <tr><td>Home nurse</td><td>Medicines, injections, wound dressing, feeding tube, tracheostomy and catheter care</td><td>Parent needs medical procedures at home</td></tr>
+          <tr><td>Assisted living</td><td>Daily help in a supervised home</td><td>Parent is mobile but needs help and company</td></tr>
+          <tr><td>Old age home with nursing care</td><td>Round-the-clock nursing in a care home</td><td>Bedridden, advanced dementia, or after a stroke</td></tr>
+          <tr><td>Palliative care</td><td>Comfort, pain relief and family support in serious illness</td><td>Cancer or other illness where comfort is the goal</td></tr>
+          <tr><td>Respite care</td><td>Short stays of days or weeks</td><td>The family carer needs a break or is travelling</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Step 1: Write down what help your parent needs</h2>
+      <p>List a normal day: getting up, bathing, toileting, meals, medicines, walking, sleep. Mark what they do alone, what needs help, and what needs a trained nurse. This list tells you whether a caretaker is enough or a nurse is needed, and it makes every quote you get comparable.</p>
+
+      <h2>Step 2: Decide between home and a care home</h2>
+      <p>Care at home keeps your parent in familiar surroundings, but the family still manages the house, supplies, doctor visits and backup when a caretaker is on leave. A care home handles all of that and has more staff at night. Our <a href="/blog/home-care-vs-old-age-home-bangalore" class="text-teal-600 underline font-semibold">home care vs old age home guide</a> walks through the trade-offs.</p>
+
+      <h2>Step 3: Check for specialist needs</h2>
+      <ul>
+        <li><strong>Memory loss or wandering:</strong> look for <a href="/dementia-alzheimers-care-bangalore" class="text-teal-600 underline font-semibold">dementia and Alzheimer's care</a> with staff trained for it.</li>
+        <li><strong>Tremor, stiffness, falls:</strong> see <a href="/parkinsons-care-bangalore" class="text-teal-600 underline font-semibold">Parkinson's care</a>.</li>
+        <li><strong>After a stroke or surgery:</strong> see <a href="/stroke-paralysis-care-bangalore" class="text-teal-600 underline font-semibold">stroke and paralysis care</a> and <a href="/post-surgery-rehabilitation-care" class="text-teal-600 underline font-semibold">post-surgery care</a>.</li>
+        <li><strong>Serious illness:</strong> see <a href="/palliative-cancer-care-bangalore" class="text-teal-600 underline font-semibold">palliative and cancer care</a>.</li>
+      </ul>
+
+      <h2>Step 4: Questions to ask any elder care provider</h2>
+      <ul>
+        <li>Are caretakers and nurses trained and background-checked?</li>
+        <li>Who replaces the caretaker or nurse on leave, and how fast?</li>
+        <li>Who supervises the staff, and how often do they check in with the family?</li>
+        <li>What does the fee include, and what is extra?</li>
+        <li>What happens in an emergency at night?</li>
+      </ul>
+
+      <h2>Elder care at Bangalore Care Takers</h2>
+      <p>Since 2016, Bangalore Care Takers has provided an old age home with nursing care in Kothanur, North Bangalore, and <a href="/home-nursing-services-bangalore" class="text-teal-600 underline font-semibold">home nurses and caretakers</a> across the city in 8, 12 and 24-hour shifts. We care for elders with dementia, Parkinson's, stroke, and those who are bedridden or recovering from surgery. Read more on our <a href="/elderly-care-in-bangalore" class="text-teal-600 underline font-semibold">elderly care in Bangalore</a> page or <a href="/contact-us" class="text-teal-600 underline font-semibold">talk to the care team</a>.</p>
+    `,
+    faq: [
+      { question: 'What elder care services are available in Bangalore?', answer: 'Caretakers and nurses at home in 8, 12 or 24-hour shifts, assisted living, old age homes with nursing care, day care, respite stays, and specialist dementia, Parkinson\'s, stroke, post-surgery and palliative care.' },
+      { question: 'Do I need a caretaker or a nurse for my elderly parent?', answer: 'A caretaker helps with bathing, toileting, meals, walking and company. A nurse is needed for medical tasks such as injections, wound dressing, feeding tubes, tracheostomy or catheter care. List your parent\'s daily needs and ask the provider to match the staff to them.' },
+      { question: 'How do I find elder care services near me in Bangalore?', answer: 'Check the provider covers your area, ask for trained and background-checked staff, confirm replacement cover, and get a written list of what the fee includes. Bangalore Care Takers provides home care across Bangalore and runs a care home in Kothanur.' }
+    ]
   }
 ];
+
 // Longer follow-up sections live in blogExtras.js.
 BLOG_POSTS.forEach((post) => { if (BLOG_EXTRAS[post.slug]) post.content += BLOG_EXTRAS[post.slug]; });
 
